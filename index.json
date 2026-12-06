@@ -1,0 +1,62 @@
+{
+  "name": "Personal AI Agent Usage Records",
+  "version": "2026-12-07",
+  "what_this_is": "Short records on using personal AI agents, each summarising one point from official public documentation in our own words, with the source URL and the date we last read it. Editorial suggestions are kept in a separate 'tip' field.",
+  "what_this_is_not": "Not independently tested on real accounts. Not affiliated with or endorsed by the companies named. Products change quickly, so check last_verified and the source before relying on a record.",
+  "total_records": 320,
+  "records_by_agent": {
+    "Meta Muse": 52,
+    "ChatGPT dots": 72,
+    "Gemini Tasks": 59,
+    "Pickle": 56,
+    "Claude Duet": 56,
+    "Cross-agent comparisons": 25
+  },
+  "records_by_category": {
+    "basics": 77,
+    "permissions_and_payments": 65,
+    "how_to_ask": 34,
+    "failures_and_recovery": 56,
+    "safety": 65,
+    "use_cases": 23
+  },
+  "oldest_last_verified": "2026-12-07",
+  "newest_last_verified": "2026-12-07",
+  "audited_records": 219,
+  "record_fields": {
+    "id": "stable identifier",
+    "agent": "product the record is about, or 'any' for cross-agent comparisons",
+    "category": "one of: basics, permissions_and_payments, how_to_ask, failures_and_recovery, safety, use_cases",
+    "situation": "when the record applies",
+    "fact": "what the official source states, in our own words",
+    "tip": "our suggestion, or null; never part of the source",
+    "source_url": "page the fact was read from",
+    "source_title": "title of that page",
+    "last_verified": "date the page was last read",
+    "audited": "true if a second, independent model re-checked the fact against the source"
+  },
+  "free_files": [
+    "index.json",
+    "toc.json",
+    "sample/sample.json",
+    "sample/sample.md"
+  ],
+  "paid_files": [
+    "all.json",
+    "meta-muse.json",
+    "chatgpt-dots.json",
+    "gemini-tasks.json",
+    "pickle.json",
+    "claude-duet.json",
+    "cross-agent.json",
+    "meta-muse.md",
+    "chatgpt-dots.md",
+    "gemini-tasks.md",
+    "pickle.md",
+    "claude-duet.md",
+    "cross-agent.md"
+  ],
+  "price": "3.00 USD, one-time",
+  "purchase": "https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00",
+  "contact": "https://github.com/tegnike/agent-field-notes/issues"
+}
