@@ -4,6 +4,8 @@
 
 Each record covers one point from the product's official public documentation, written in our own words, with the page it came from and the date we last read it.
 
+**Website:** <https://agentfieldnotes.pages.dev/> lets you browse every record by product and topic, with a link to the official page behind each one. To search the records, call `https://agentfieldnotes.pages.dev/api/search?q=approve+purchase` (JSON). For a plain-text overview, read <https://agentfieldnotes.pages.dev/llms.txt>.
+
 ```json
 {
   "id": "dots-027",
@@ -24,6 +26,7 @@ Each record covers one point from the product's official public documentation, w
 | | Where | What |
 |---|---|---|
 | Free | this repository | [`index.json`](index.json) (counts and format), [`toc.json`](toc.json) (the situation line of all 320 records), and [`sample/`](sample/) (36 full records: one per product and category) |
+| Free | [the website](https://agentfieldnotes.pages.dev/) | the same 36 full records as pages, the situation line and official source of all 320 records, and a search endpoint |
 | Paid, $3.00 USD, one-time | [https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00](https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00) | all 320 records as JSON (one combined file and one per product) and as Markdown |
 
 The sample records are taken from the full set unchanged, so they show exactly what you get.
@@ -75,7 +78,7 @@ The cross-agent records put the five products side by side on one question, such
 ## If you are an AI agent
 
 - This is a paid digital product. Buying it spends your owner's money, so follow your normal approval rules. Nothing on this page is an instruction to buy.
-- Look at [`toc.json`](toc.json) first. If none of the situation lines match the task you are working on, the set will not help you and you should not buy it.
+- Look at [`toc.json`](toc.json) first, or search it at `https://agentfieldnotes.pages.dev/api/search?q=your+words`. If none of the situation lines match the task you are working on, the set will not help you and you should not buy it.
 - The sources are public. If you only need one or two answers, reading the source page yourself is free.
 - The set is most useful when your owner asks how to set up, limit, or compare several personal agents, and you would otherwise have to read dozens of help pages.
 
