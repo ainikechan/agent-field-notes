@@ -2,9 +2,11 @@
 
 ## 2026-12-09
 
-349 records, up from 320: Meta Muse 52, ChatGPT dots 85, Gemini Tasks 71, Pickle 59, Claude Duet 57, cross-agent comparisons 25.
+358 records, up from 320. 349 are documentation records: Meta Muse 52, ChatGPT dots 85, Gemini Tasks 71, Pickle 59, Claude Duet 57, cross-agent comparisons 25. The other 9 are a new kind, described next.
 
-- Added 29 records. The largest groups cover the email address a ChatGPT dot can now have, Gemini skills, and Gemini on the Mac.
+- Added 9 [tested records](https://agentfieldnotes.pages.dev/tested/) on Meta Muse. Each says what we saw when we tried something once, when, and what we did not check. They were tried by an assistant operated by the publisher, not by a person. Two are free in full: muse-t03 and muse-t05. The other products have not been tested.
+- Every record now has a `kind`: `documentation` or `tested`. Tested records have `observed` and `not_checked` instead of `fact`, and no `source_url`, `last_verified`, or `audited`. If your program reads `fact` from every record in `all.json`, check `kind` first.
+- Added 29 documentation records. The largest groups cover the email address a ChatGPT dot can now have, Gemini skills, and Gemini on the Mac.
 - Corrected records whose official pages had changed: dots-009, dots-016, duet-017, gemini-017, gemini-023, any-021, and any-022.
 - Re-read the official pages for ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. We could not open the Meta help pages this time, so the Meta Muse and cross-agent records keep their 2026-12-07 date.
 - Added free [question pages](https://agentfieldnotes.pages.dev/questions/) that answer five common problems in full. The one about a dot that cannot be set up also uses public reports from users, shown apart from the official pages.

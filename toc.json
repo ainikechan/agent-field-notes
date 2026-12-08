@@ -1,2096 +1,2508 @@
 [
   {
     "id": "muse-001",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When explaining what Muse is."
   },
   {
     "id": "muse-002",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When checking whether Muse is available where the user lives."
   },
   {
     "id": "muse-003",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When signing in to Muse for the first time."
   },
   {
     "id": "muse-004",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When the user asks whether Muse costs money."
   },
   {
     "id": "muse-005",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When deciding between a subscription and one-off tokens."
   },
   {
     "id": "muse-006",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When the user wants to buy additional Muse tokens."
   },
   {
     "id": "muse-007",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When keeping separate topics apart in Muse."
   },
   {
     "id": "muse-008",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When the user wants to talk to Muse by voice."
   },
   {
     "id": "muse-009",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When checking what Muse's built-in skills are."
   },
   {
     "id": "muse-010",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When using Muse inside the user's own Chrome browser."
   },
   {
     "id": "muse-011",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "basics",
     "situation": "When wondering which Meta products are connected without setup."
   },
   {
     "id": "muse-012",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "how_to_ask",
     "situation": "When sending several requests in a row."
   },
   {
     "id": "muse-013",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "how_to_ask",
     "situation": "When asking Muse to carry out a task."
   },
   {
     "id": "muse-014",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "how_to_ask",
     "situation": "When writing a request that Muse should handle well."
   },
   {
     "id": "muse-015",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "how_to_ask",
     "situation": "When unsure what Muse can do."
   },
   {
     "id": "muse-016",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "how_to_ask",
     "situation": "When Muse sends something to other people on the user's behalf."
   },
   {
     "id": "muse-017",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "how_to_ask",
     "situation": "When the user wants to know what Muse did in the browser."
   },
   {
     "id": "muse-018",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "how_to_ask",
     "situation": "When the user wants to check where an answer came from."
   },
   {
     "id": "muse-019",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When Muse is about to buy something."
   },
   {
     "id": "muse-020",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When choosing how Muse should pay."
   },
   {
     "id": "muse-021",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When Muse pays with a card already saved on a merchant account."
   },
   {
     "id": "muse-022",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When connecting an app or service to Muse."
   },
   {
     "id": "muse-023",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When the user wants Muse to read from a service but not act in it."
   },
   {
     "id": "muse-024",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When disconnecting a service from Muse."
   },
   {
     "id": "muse-025",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When setting how often Muse must ask before acting in connected apps."
   },
   {
     "id": "muse-026",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When setting how often Muse must ask before visiting websites."
   },
   {
     "id": "muse-027",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When answering an approval request from Muse."
   },
   {
     "id": "muse-028",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When reviewing or revoking permissions already given to Muse."
   },
   {
     "id": "muse-029",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "permissions_and_payments",
     "situation": "When managing device-level connectors."
   },
   {
     "id": "muse-030",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "failures_and_recovery",
     "situation": "When Muse is doing something unexpected in its browser."
   },
   {
     "id": "muse-031",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "failures_and_recovery",
     "situation": "When Muse is working in the user's own Chrome and needs to be interrupted."
   },
   {
     "id": "muse-032",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "failures_and_recovery",
     "situation": "When checking afterwards whether a purchase went through."
   },
   {
     "id": "muse-033",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "failures_and_recovery",
     "situation": "When the user wants Muse to reverse something it did."
   },
   {
     "id": "muse-034",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "failures_and_recovery",
     "situation": "When reconstructing what Muse has done."
   },
   {
     "id": "muse-035",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "failures_and_recovery",
     "situation": "When the user wants to start Muse over from scratch."
   },
   {
     "id": "muse-036",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When judging how far to trust Muse's safeguards."
   },
   {
     "id": "muse-037",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When a new user is deciding what to delegate first."
   },
   {
     "id": "muse-038",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When Muse needs a login to act on a website."
   },
   {
     "id": "muse-039",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When Muse browses third-party websites for the user."
   },
   {
     "id": "muse-040",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When letting Muse use the user's own Chrome through the extension."
   },
   {
     "id": "muse-041",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When connecting an email or calendar account."
   },
   {
     "id": "muse-042",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When connecting a service that is not in Muse's Connector list."
   },
   {
     "id": "muse-043",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When the user does not want their Muse activity used for AI training."
   },
   {
     "id": "muse-044",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When the user wants Muse to forget something."
   },
   {
     "id": "muse-045",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When checking or editing what Muse has stored about the user."
   },
   {
     "id": "muse-046",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "safety",
     "situation": "When the user wants a copy of their Muse data."
   },
   {
     "id": "muse-047",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "use_cases",
     "situation": "When deciding what to give Muse's browser to do."
   },
   {
     "id": "muse-048",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "use_cases",
     "situation": "When setting a reminder with Muse."
   },
   {
     "id": "muse-049",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "use_cases",
     "situation": "When working with files or asking Muse to produce one."
   },
   {
     "id": "muse-050",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "use_cases",
     "situation": "When a request depends on location, files, or the web."
   },
   {
     "id": "muse-051",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "use_cases",
     "situation": "When tracking personal goals with Muse."
   },
   {
     "id": "muse-052",
+    "kind": "documentation",
     "agent": "Meta Muse",
     "category": "use_cases",
     "situation": "When personalising how Muse behaves."
   },
   {
     "id": "dots-001",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner asks what a dot is and how it differs from an ordinary ChatGPT conversation"
   },
   {
     "id": "dots-002",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When checking whether a personal ChatGPT plan includes a dot"
   },
   {
     "id": "dots-003",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner uses ChatGPT through a Business or Enterprise workspace"
   },
   {
     "id": "dots-004",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When estimating how much work a dot can do on ChatGPT Plus"
   },
   {
     "id": "dots-005",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner asks what ChatGPT Plus costs and what it covers"
   },
   {
     "id": "dots-006",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When setting up a dot for the first time"
   },
   {
     "id": "dots-007",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When naming a dot or changing how it looks"
   },
   {
     "id": "dots-008",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner plans to downgrade from Pro to Plus"
   },
   {
     "id": "dots-009",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When choosing where to reach a dot during the day"
   },
   {
     "id": "dots-010",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner wants to talk to the dot by voice"
   },
   {
     "id": "dots-011",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner wants to text the dot from their phone"
   },
   {
     "id": "dots-012",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When turning texting on or off"
   },
   {
     "id": "dots-013",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When deciding what is appropriate to send to the dot by text message"
   },
   {
     "id": "dots-014",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When asked which models power a dot"
   },
   {
     "id": "dots-015",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When deciding which apps to connect to a dot"
   },
   {
     "id": "dots-016",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner wants the dot to work in Slack or with their email"
   },
   {
     "id": "dots-017",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner wants the dot to run work in a Codex cloud environment"
   },
   {
     "id": "dots-018",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When giving a dot a new task"
   },
   {
     "id": "dots-019",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When checking what a dot has done on a task so far"
   },
   {
     "id": "dots-020",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When the dot is working in its cloud browser and the owner wants to step in"
   },
   {
     "id": "dots-021",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When setting up a reminder or a recurring check"
   },
   {
     "id": "dots-022",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When telling a dot what it may do alone and when it must ask first"
   },
   {
     "id": "dots-023",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When approving a message the dot will send later or repeatedly"
   },
   {
     "id": "dots-024",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When correcting a dot's work on a specific task"
   },
   {
     "id": "dots-025",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When writing a standing request for a dot and looking for a model to follow"
   },
   {
     "id": "dots-026",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When the owner wants to know or change what the dot remembers about them"
   },
   {
     "id": "dots-027",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When the owner already has plugins connected in ChatGPT and adds a dot"
   },
   {
     "id": "dots-028",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When connecting or disconnecting an app for a dot"
   },
   {
     "id": "dots-029",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When the owner wants the dot to use files or tools on their own computer"
   },
   {
     "id": "dots-030",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When the owner asks whether a dot can use the camera, microphone, or screen"
   },
   {
     "id": "dots-031",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When predicting whether a dot will act, ask for approval, or hand a step back"
   },
   {
     "id": "dots-032",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When customizing what a dot may do without asking"
   },
   {
     "id": "dots-033",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When asking a dot to share personal information with someone"
   },
   {
     "id": "dots-034",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When the owner wants a dot to buy something with a card"
   },
   {
     "id": "dots-035",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When checking whether the owner's card can be added to Wallet"
   },
   {
     "id": "dots-036",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When adding a card to Wallet"
   },
   {
     "id": "dots-037",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When the owner asks whether the dot or the store sees their real card number"
   },
   {
     "id": "dots-038",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When a purchase request from the dot appears"
   },
   {
     "id": "dots-039",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When a purchase involves a subscription or other recurring charge"
   },
   {
     "id": "dots-040",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When reviewing, changing, or removing cards saved in Wallet"
   },
   {
     "id": "dots-041",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When the owner wants the dot to pay with a card already saved at a store's website"
   },
   {
     "id": "dots-042",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a Wallet checkout result is unclear, fails, or leaves a pending charge"
   },
   {
     "id": "dots-043",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When something goes wrong with a Wallet purchase and the owner needs to know whom to contact"
   },
   {
     "id": "dots-044",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a card will not save to Wallet or the bank locks it during verification"
   },
   {
     "id": "dots-045",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When the dot or a form asks for card details, codes, or contact details during a purchase"
   },
   {
     "id": "dots-046",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When a website needs the owner to sign in during a dot task"
   },
   {
     "id": "dots-047",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When the owner wants to sign in to a site with a login saved in 1Password"
   },
   {
     "id": "dots-048",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When wondering what a dot can do in the background without being asked"
   },
   {
     "id": "dots-049",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When explaining what checks an action passes before a dot carries it out"
   },
   {
     "id": "dots-050",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When a dot reads emails, web pages, or documents that might contain hidden instructions"
   },
   {
     "id": "dots-051",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When a dot's work stops with a safety warning"
   },
   {
     "id": "dots-052",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When hardening the account a dot runs under"
   },
   {
     "id": "dots-053",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When the owner asks how a dot's memory relates to ChatGPT memory"
   },
   {
     "id": "dots-054",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When the owner wants to inspect or erase something specific a dot has remembered"
   },
   {
     "id": "dots-055",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When the owner asks whether dot activity is used to train models"
   },
   {
     "id": "dots-056",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When a dot handles other people's personal data for an owner based in the EEA or the UK"
   },
   {
     "id": "dots-057",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a Plus user or anyone else cannot find their dot"
   },
   {
     "id": "dots-058",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a dot cannot use the owner's computer or local tools"
   },
   {
     "id": "dots-059",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a dot cannot use a connected app"
   },
   {
     "id": "dots-060",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a dot cannot get into or is blocked by a website"
   },
   {
     "id": "dots-061",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When the owner approved an action but the dot still does not do it"
   },
   {
     "id": "dots-062",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a dot stopped working or missed an instruction"
   },
   {
     "id": "dots-063",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When the owner cannot find files or results a dot produced"
   },
   {
     "id": "dots-064",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a dot made a mistake or took an action the owner did not intend"
   },
   {
     "id": "dots-065",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When the owner wants to pause a dot temporarily"
   },
   {
     "id": "dots-066",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When the owner wants to reset or delete a dot"
   },
   {
     "id": "dots-067",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "use_cases",
     "situation": "When looking for everyday, personal things a dot can watch for"
   },
   {
     "id": "dots-068",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "use_cases",
     "situation": "When the owner wants a dot to handle errands through partner services"
   },
   {
     "id": "dots-069",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "use_cases",
     "situation": "When looking for work-related things a dot can take on"
   },
   {
     "id": "dots-070",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "use_cases",
     "situation": "When picking a first project to hand to a new dot"
   },
   {
     "id": "dots-071",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "use_cases",
     "situation": "When looking for examples of long-running, role-specific work for a dot"
   },
   {
     "id": "dots-072",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When the owner asks to see or delete a specific thing the dot remembers"
   },
   {
     "id": "dots-073",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner wants to give their dot its own email address"
   },
   {
     "id": "dots-074",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When choosing the address for a dot's email"
   },
   {
     "id": "dots-075",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "how_to_ask",
     "situation": "When handing a dot a task by email"
   },
   {
     "id": "dots-076",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When a dot is copied on an email thread with other people"
   },
   {
     "id": "dots-077",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a dot did not act on an email the owner sent it"
   },
   {
     "id": "dots-078",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When email from the owner's custom domain never reaches the dot"
   },
   {
     "id": "dots-079",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When the owner asks a dot to email someone new from its own address"
   },
   {
     "id": "dots-080",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When the owner wants to check or delete what went through the dot's email"
   },
   {
     "id": "dots-081",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "basics",
     "situation": "When the owner asks whether recipients can tell that an email came from a dot"
   },
   {
     "id": "dots-082",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "permissions_and_payments",
     "situation": "When an Enterprise admin decides what members' dots may do"
   },
   {
     "id": "dots-083",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When a member leaves a workspace and their dot has to be shut down"
   },
   {
     "id": "dots-084",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When other people in Slack mention or message the owner's dot"
   },
   {
     "id": "dots-085",
+    "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When signing in with 1Password does not go through"
   },
   {
     "id": "gemini-001",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When checking whether an owner can use tasks in Gemini at all"
   },
   {
     "id": "gemini-002",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When an owner mixes up tasks, schedules, and skills"
   },
   {
     "id": "gemini-003",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When an owner asks where Spark went"
   },
   {
     "id": "gemini-004",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When starting a new task on a computer"
   },
   {
     "id": "gemini-005",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When planning how many tasks to run at once"
   },
   {
     "id": "gemini-006",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When a task has to work on websites and the owner's computer may be closed"
   },
   {
     "id": "gemini-007",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When choosing what kind of schedule a plan allows"
   },
   {
     "id": "gemini-008",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When an owner travels or moves and has time-based schedules"
   },
   {
     "id": "gemini-009",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When deciding what output file to ask a task for"
   },
   {
     "id": "gemini-010",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When checking which apps and data a task can draw on"
   },
   {
     "id": "gemini-011",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When an owner wants to switch task mode off"
   },
   {
     "id": "gemini-012",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When looking for tasks that are waiting on the owner"
   },
   {
     "id": "gemini-013",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When a task involves code or heavy data processing"
   },
   {
     "id": "gemini-014",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When an owner wants to create tasks by email"
   },
   {
     "id": "gemini-015",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When an owner wants to create or follow tasks by text message"
   },
   {
     "id": "gemini-016",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When checking whether task memory is available to an owner"
   },
   {
     "id": "gemini-017",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When checking whether an owner can use auto browse in Gemini in Chrome"
   },
   {
     "id": "gemini-018",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "use_cases",
     "situation": "When suggesting what to hand off as a task"
   },
   {
     "id": "gemini-019",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "use_cases",
     "situation": "When a task should act inside Google Workspace"
   },
   {
     "id": "gemini-020",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "use_cases",
     "situation": "When considering work for the remote computer"
   },
   {
     "id": "gemini-021",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "use_cases",
     "situation": "When suggesting what to give auto browse in Chrome"
   },
   {
     "id": "gemini-022",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When an owner does not know how to begin with tasks and skills"
   },
   {
     "id": "gemini-023",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When telling Gemini to use a specific existing skill"
   },
   {
     "id": "gemini-024",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When a running task is heading the wrong way"
   },
   {
     "id": "gemini-025",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When setting up a time-based schedule by hand instead of by conversation"
   },
   {
     "id": "gemini-026",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When asking Gemini to buy something"
   },
   {
     "id": "gemini-027",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When starting an auto browse task in Chrome"
   },
   {
     "id": "gemini-028",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When Gemini asks for permission inside a task thread"
   },
   {
     "id": "gemini-029",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When setting default permissions for a connected app"
   },
   {
     "id": "gemini-030",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When deciding whether Gemini may open a browser without asking"
   },
   {
     "id": "gemini-031",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When an owner assumes Always allow removes every confirmation"
   },
   {
     "id": "gemini-032",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When checking whether an owner can have Gemini make purchases"
   },
   {
     "id": "gemini-033",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When deciding whether Gemini may pay without a final check"
   },
   {
     "id": "gemini-034",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When tracking what Gemini bought or is about to buy"
   },
   {
     "id": "gemini-035",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When auto browse in Chrome reaches a step it will not do alone"
   },
   {
     "id": "gemini-036",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When reviewing what Gemini in Chrome is allowed to do"
   },
   {
     "id": "gemini-037",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When a new schedule cannot be created or resumed"
   },
   {
     "id": "gemini-038",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When a schedule ran late or did not run"
   },
   {
     "id": "gemini-039",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When an owner wants an instant alert from a monitor"
   },
   {
     "id": "gemini-040",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When a schedule needs to be changed"
   },
   {
     "id": "gemini-041",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When a schedule should run while the owner's device is off"
   },
   {
     "id": "gemini-042",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When a task must be stopped"
   },
   {
     "id": "gemini-043",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When a task is stuck at a sign-in page or needs the owner's hands"
   },
   {
     "id": "gemini-044",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When a purchase task needs changing or cancelling"
   },
   {
     "id": "gemini-045",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When an owner deletes a task thread"
   },
   {
     "id": "gemini-046",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When turning off network access for the remote computer"
   },
   {
     "id": "gemini-047",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When an email to Gemini did not produce the expected task"
   },
   {
     "id": "gemini-048",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When text messaging with Gemini stops working"
   },
   {
     "id": "gemini-049",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When judging how far to trust an auto browse result"
   },
   {
     "id": "gemini-050",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When a task needs a password or card number"
   },
   {
     "id": "gemini-051",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When considering a schedule that touches sensitive data or actions"
   },
   {
     "id": "gemini-052",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When a task will read websites, emails, or documents from others"
   },
   {
     "id": "gemini-053",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When an owner asks what Gemini may reveal to websites"
   },
   {
     "id": "gemini-054",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When deciding how closely to watch a task"
   },
   {
     "id": "gemini-055",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When a task request touches Google Tasks"
   },
   {
     "id": "gemini-056",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When the remote browser has been used to sign in to sites"
   },
   {
     "id": "gemini-057",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When network access for the remote computer is on"
   },
   {
     "id": "gemini-058",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When an owner texts with Gemini about private matters"
   },
   {
     "id": "gemini-059",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When an owner wants to limit what task memory keeps"
   },
   {
     "id": "gemini-060",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When the owner wants to save reusable instructions as a Gemini skill"
   },
   {
     "id": "gemini-061",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When Gemini does not pick up a skill on its own"
   },
   {
     "id": "gemini-062",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "how_to_ask",
     "situation": "When moving a skill from Claude or GitHub to Gemini"
   },
   {
     "id": "gemini-063",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When uploading a skill to Gemini fails with an error"
   },
   {
     "id": "gemini-064",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When sharing a Gemini skill with other people"
   },
   {
     "id": "gemini-065",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When a Gemini task should work on files on a Mac"
   },
   {
     "id": "gemini-066",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "safety",
     "situation": "When connecting Mac folders that hold important or shared files"
   },
   {
     "id": "gemini-067",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When the owner wants to run tasks on their Mac from a phone"
   },
   {
     "id": "gemini-068",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "permissions_and_payments",
     "situation": "When limiting which Mac apps Gemini may open and use"
   },
   {
     "id": "gemini-069",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "use_cases",
     "situation": "When the owner wants Gemini to sort, edit, or share Google Photos"
   },
   {
     "id": "gemini-070",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "basics",
     "situation": "When comparing how much Gemini use each Google AI plan allows"
   },
   {
     "id": "gemini-071",
+    "kind": "documentation",
     "agent": "Gemini Tasks",
     "category": "failures_and_recovery",
     "situation": "When the Gemini usage limit is reached in the middle of work"
   },
   {
     "id": "pickle-001",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When the owner asks what Pickle is and who can use it"
   },
   {
     "id": "pickle-002",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When explaining how Pickle actually carries out a task"
   },
   {
     "id": "pickle-003",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When choosing a plan or estimating how much Pickle can do per week"
   },
   {
     "id": "pickle-004",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When working out what uses up the weekly limit"
   },
   {
     "id": "pickle-005",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When Pickle is asked to place several phone calls"
   },
   {
     "id": "pickle-006",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When the owner wants to cancel or restore a subscription"
   },
   {
     "id": "pickle-007",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When the owner previously had Pickle Plus"
   },
   {
     "id": "pickle-008",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When the owner asks whether the morning brief is on and whether it costs usage"
   },
   {
     "id": "pickle-009",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When reviewing, pausing or deleting scheduled tasks"
   },
   {
     "id": "pickle-010",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When the owner wants to delete their Pickle account"
   },
   {
     "id": "pickle-011",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "how_to_ask",
     "situation": "When handing a new task to Pickle"
   },
   {
     "id": "pickle-012",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "how_to_ask",
     "situation": "When the request includes decisions already made, or the owner forgot which account to use"
   },
   {
     "id": "pickle-013",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "how_to_ask",
     "situation": "When details need to change while a task is running"
   },
   {
     "id": "pickle-014",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "how_to_ask",
     "situation": "When setting up a recurring or timed job"
   },
   {
     "id": "pickle-015",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "how_to_ask",
     "situation": "When starting a task from a suggestion instead of typing it"
   },
   {
     "id": "pickle-016",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "how_to_ask",
     "situation": "When asking Pickle to pass a message to another Pickle user"
   },
   {
     "id": "pickle-017",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When Pickle is about to spend money"
   },
   {
     "id": "pickle-018",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When the final price differs from the approved amount"
   },
   {
     "id": "pickle-019",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When the owner wants to pre-approve a purchase"
   },
   {
     "id": "pickle-020",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When Pickle needs a card to pay"
   },
   {
     "id": "pickle-021",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When the owner prefers not to hand over a real card number"
   },
   {
     "id": "pickle-022",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When a task requires signing in to a website"
   },
   {
     "id": "pickle-023",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When managing a saved login or handling two-factor sign-in"
   },
   {
     "id": "pickle-024",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When connecting an app such as email or calendar"
   },
   {
     "id": "pickle-025",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When removing Pickle's access to one service"
   },
   {
     "id": "pickle-026",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When deciding how long Pickle may keep using cards and accounts unattended"
   },
   {
     "id": "pickle-027",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "permissions_and_payments",
     "situation": "When the owner wants to cut off card and account access immediately"
   },
   {
     "id": "pickle-028",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When Pickle stops replying or a scheduled job did not run"
   },
   {
     "id": "pickle-029",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When Pickle gets stuck on a step only a human can do"
   },
   {
     "id": "pickle-030",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When the browser hand-over card no longer opens"
   },
   {
     "id": "pickle-031",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When checking how a handed-off task is going"
   },
   {
     "id": "pickle-032",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When a task needs to be stopped"
   },
   {
     "id": "pickle-033",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When a payment attempt is interrupted or keeps failing"
   },
   {
     "id": "pickle-034",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When a message passed to a friend gets no reply"
   },
   {
     "id": "pickle-035",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When the owner wants to see exactly what happened on a call Pickle made"
   },
   {
     "id": "pickle-036",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When the owner changes phones or the encryption key cannot be found"
   },
   {
     "id": "pickle-037",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When the owner is about to type a password or card number into the chat"
   },
   {
     "id": "pickle-038",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When asked what Pickle's AI can see of a saved card"
   },
   {
     "id": "pickle-039",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When asked where a saved login can be used and what the AI sees of it"
   },
   {
     "id": "pickle-040",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When asked who besides the owner can see conversations and memories"
   },
   {
     "id": "pickle-041",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When the owner wants an audit trail of what Pickle did with cards and accounts"
   },
   {
     "id": "pickle-042",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When interpreting entries in the Access log"
   },
   {
     "id": "pickle-043",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When deciding how much Pickle may tell a particular person"
   },
   {
     "id": "pickle-044",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When the owner has information that must never be passed on"
   },
   {
     "id": "pickle-045",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When a connected app holds information the owner may not want repeated to others"
   },
   {
     "id": "pickle-046",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When the owner tells Pickle in conversation to share more with someone"
   },
   {
     "id": "pickle-047",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When judging how far to trust Pickle with content written by other people"
   },
   {
     "id": "pickle-048",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When asked which of Pickle's security claims can be checked from outside"
   },
   {
     "id": "pickle-049",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When asked what happens to a password or card number at the moment it is typed into a site"
   },
   {
     "id": "pickle-050",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When assuming Pickle is logged out of sites once access has lapsed"
   },
   {
     "id": "pickle-051",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When Pickle talks with another person or their Pickle on the owner's behalf"
   },
   {
     "id": "pickle-052",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When asked how long data lingers after an account is deleted"
   },
   {
     "id": "pickle-053",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "use_cases",
     "situation": "When looking for everyday errands Pickle is described as handling"
   },
   {
     "id": "pickle-054",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "use_cases",
     "situation": "When looking for heavier web tasks Pickle is described as handling"
   },
   {
     "id": "pickle-055",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "use_cases",
     "situation": "When considering which accounts to connect and why"
   },
   {
     "id": "pickle-056",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When the user is in Japan and asks about Pickle plans"
   },
   {
     "id": "pickle-057",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "basics",
     "situation": "When talking to Pickle by voice from Chat"
   },
   {
     "id": "pickle-058",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "safety",
     "situation": "When someone the owner does not know has their Pickle contact the owner's Pickle"
   },
   {
     "id": "pickle-059",
+    "kind": "documentation",
     "agent": "Pickle",
     "category": "failures_and_recovery",
     "situation": "When the owner wants to stop their Pickle from talking with someone's Pickle"
   },
   {
     "id": "duet-001",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When explaining what Claude Duet is"
   },
   {
     "id": "duet-002",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When checking whether someone is eligible for Claude Duet"
   },
   {
     "id": "duet-003",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When checking which countries Claude Duet is available in"
   },
   {
     "id": "duet-004",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When someone on a Team plan asks about Claude Duet"
   },
   {
     "id": "duet-005",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When joining the waitlist and setting up the app"
   },
   {
     "id": "duet-006",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When someone joined the waitlist or accepted an invitation but still cannot get in"
   },
   {
     "id": "duet-007",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When asked which devices Claude Duet runs on"
   },
   {
     "id": "duet-008",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When someone wants to pick the model Claude Duet uses"
   },
   {
     "id": "duet-009",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When wondering what context Claude Duet starts with and how conversations are organized"
   },
   {
     "id": "duet-010",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When describing what Claude Duet does without being asked"
   },
   {
     "id": "duet-011",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When tracking what Claude Duet is working on"
   },
   {
     "id": "duet-012",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When looking for the output of a larger job"
   },
   {
     "id": "duet-013",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When planning work that depends on what Claude Duet can see or reach"
   },
   {
     "id": "duet-014",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When working out what Claude Duet costs and how it uses plan limits"
   },
   {
     "id": "duet-015",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When looking up the price of the plans that include Claude Duet"
   },
   {
     "id": "duet-016",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When usage limits run low while trying Claude Duet"
   },
   {
     "id": "duet-017",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When deciding when to use a limit reset"
   },
   {
     "id": "duet-018",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When asked about features announced as coming soon"
   },
   {
     "id": "duet-019",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When asking which actions need the owner's approval"
   },
   {
     "id": "duet-020",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When reviewing an approval request"
   },
   {
     "id": "duet-021",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When a request involves trading, bank transfers, or another person's account"
   },
   {
     "id": "duet-022",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When hoping to stop repeated approval prompts with a \"don't ask me again\" rule"
   },
   {
     "id": "duet-023",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When connecting apps for Claude Duet to use"
   },
   {
     "id": "duet-024",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When disconnecting an app from Claude Duet"
   },
   {
     "id": "duet-025",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When deciding whether Claude Duet may search past chats"
   },
   {
     "id": "duet-026",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When connecting or disconnecting Link in Claude Duet"
   },
   {
     "id": "duet-027",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When paying for a purchase with Link"
   },
   {
     "id": "duet-028",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When checking whether Link can be used for a given purchase"
   },
   {
     "id": "duet-029",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When asked what payment details Claude Duet can see through Link"
   },
   {
     "id": "duet-030",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When connecting Shop Pay and paying with it"
   },
   {
     "id": "duet-031",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "permissions_and_payments",
     "situation": "When asked how Shop Pay relates to the Shopify connector and what it exposes"
   },
   {
     "id": "duet-032",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "how_to_ask",
     "situation": "When handing Claude Duet a task"
   },
   {
     "id": "duet-033",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "how_to_ask",
     "situation": "When Claude Duet messages too often or about the wrong things"
   },
   {
     "id": "duet-034",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "how_to_ask",
     "situation": "When looking for examples of requests to send"
   },
   {
     "id": "duet-035",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "how_to_ask",
     "situation": "When a task in progress needs a change of direction"
   },
   {
     "id": "duet-036",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "how_to_ask",
     "situation": "When asking Claude Duet to send health or financial details to someone"
   },
   {
     "id": "duet-037",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When relying on Claude Duet's drafts, summaries, or urgency calls"
   },
   {
     "id": "duet-038",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When something urgent was not flagged in time"
   },
   {
     "id": "duet-039",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When a Link purchase does not go through"
   },
   {
     "id": "duet-040",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When deciding who to contact about a problem with a purchase"
   },
   {
     "id": "duet-041",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When a purchase made through Link is not recognized"
   },
   {
     "id": "duet-042",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When Claude Duet itself misbehaves or you want to send feedback"
   },
   {
     "id": "duet-043",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When an outgoing message is held back by the sensitive-information check"
   },
   {
     "id": "duet-044",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
     "situation": "When Claude Duet cannot work on a particular website"
   },
   {
     "id": "duet-045",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When Claude Duet reads email or web pages written by other people"
   },
   {
     "id": "duet-046",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When a website asks for a password during a Claude Duet task"
   },
   {
     "id": "duet-047",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When a message or page claiming to be Claude Duet asks for a password"
   },
   {
     "id": "duet-048",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When asking Claude Duet to send credentials, card numbers, or ID numbers"
   },
   {
     "id": "duet-049",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When assessing what a website visited by Claude Duet can reach"
   },
   {
     "id": "duet-050",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When a website owner wants to recognize, allow, or block Claude Duet's browser traffic"
   },
   {
     "id": "duet-051",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When asked how long Claude Duet keeps history and memory"
   },
   {
     "id": "duet-052",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "safety",
     "situation": "When checking a number or summary Claude Duet reports"
   },
   {
     "id": "duet-053",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "use_cases",
     "situation": "When looking for business tasks Claude Duet is described as handling"
   },
   {
     "id": "duet-054",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "use_cases",
     "situation": "When looking for reported examples of proactive help"
   },
   {
     "id": "duet-055",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "use_cases",
     "situation": "When the owner wants to hand off work while away from their desk"
   },
   {
     "id": "duet-056",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "use_cases",
     "situation": "When considering Claude Duet for personal errands"
   },
   {
     "id": "duet-057",
+    "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When asked how often Claude Duet looks at connected accounts"
   },
   {
     "id": "any-001",
+    "kind": "documentation",
     "agent": "any",
     "category": "permissions_and_payments",
     "situation": "When the owner asks how each agent pays for a purchase and whether that payment method is open to them"
   },
   {
     "id": "any-002",
+    "kind": "documentation",
     "agent": "any",
     "category": "permissions_and_payments",
     "situation": "When the owner asks whether an agent can complete a purchase without asking first"
   },
   {
     "id": "any-003",
+    "kind": "documentation",
     "agent": "any",
     "category": "permissions_and_payments",
     "situation": "When the owner wants to cap how much an agent can spend, for how long, or whether it can take on recurring charges"
   },
   {
     "id": "any-004",
+    "kind": "documentation",
     "agent": "any",
     "category": "permissions_and_payments",
     "situation": "When the owner is tired of approval prompts and asks how to let an agent act without asking each time"
   },
   {
     "id": "any-005",
+    "kind": "documentation",
     "agent": "any",
     "category": "permissions_and_payments",
     "situation": "When the owner asks an agent to do something high-stakes such as moving money, changing a password, or creating an account"
   },
   {
     "id": "any-006",
+    "kind": "documentation",
     "agent": "any",
     "category": "permissions_and_payments",
     "situation": "When the owner disconnects an app or account and assumes the agent no longer knows anything from it"
   },
   {
     "id": "any-007",
+    "kind": "documentation",
     "agent": "any",
     "category": "safety",
     "situation": "When the owner asks whether the AI model or the merchant sees their real card number"
   },
   {
     "id": "any-008",
+    "kind": "documentation",
     "agent": "any",
     "category": "safety",
     "situation": "When a task needs a website login and the owner asks how each agent handles the password"
   },
   {
     "id": "any-009",
+    "kind": "documentation",
     "agent": "any",
     "category": "safety",
     "situation": "When an agent will read emails, web pages, or documents written by other people and the owner asks about hidden instructions"
   },
   {
     "id": "any-010",
+    "kind": "documentation",
     "agent": "any",
     "category": "safety",
     "situation": "When the owner does not want their agent activity used to train AI models"
   },
   {
     "id": "any-011",
+    "kind": "documentation",
     "agent": "any",
     "category": "safety",
     "situation": "When the owner wants to see, edit, or erase what an agent remembers about them"
   },
   {
     "id": "any-012",
+    "kind": "documentation",
     "agent": "any",
     "category": "safety",
     "situation": "When the owner asks an agent to send health, financial, or identity details to another person or a website"
   },
   {
     "id": "any-013",
+    "kind": "documentation",
     "agent": "any",
     "category": "failures_and_recovery",
     "situation": "When a task reaches a step only a human can do, such as a CAPTCHA, a verification code, or a manual sign-in"
   },
   {
     "id": "any-014",
+    "kind": "documentation",
     "agent": "any",
     "category": "failures_and_recovery",
     "situation": "When it is unclear whether a purchase the agent attempted actually went through"
   },
   {
     "id": "any-015",
+    "kind": "documentation",
     "agent": "any",
     "category": "failures_and_recovery",
     "situation": "When a purchase made through an agent goes wrong and the owner asks whom to contact"
   },
   {
     "id": "any-016",
+    "kind": "documentation",
     "agent": "any",
     "category": "failures_and_recovery",
     "situation": "When the owner needs to stop an agent mid-task or reverse something it already did"
   },
   {
     "id": "any-017",
+    "kind": "documentation",
     "agent": "any",
     "category": "failures_and_recovery",
     "situation": "When the owner wants to wipe an agent and start over, or delete it entirely"
   },
   {
     "id": "any-018",
+    "kind": "documentation",
     "agent": "any",
     "category": "failures_and_recovery",
     "situation": "When an agent stops taking new work, or a scheduled job is skipped, because a usage limit was reached"
   },
   {
     "id": "any-019",
+    "kind": "documentation",
     "agent": "any",
     "category": "basics",
     "situation": "When checking whether the owner's country, age, and plan qualify for each agent"
   },
   {
     "id": "any-020",
+    "kind": "documentation",
     "agent": "any",
     "category": "basics",
     "situation": "When the owner asks what each agent costs"
   },
   {
     "id": "any-021",
+    "kind": "documentation",
     "agent": "any",
     "category": "basics",
     "situation": "When the owner asks whether an agent can phone, text, or email other people on their behalf"
   },
   {
     "id": "any-022",
+    "kind": "documentation",
     "agent": "any",
     "category": "basics",
     "situation": "When the owner asks how they can reach each agent: app, voice, text message, or email"
   },
   {
     "id": "any-023",
+    "kind": "documentation",
     "agent": "any",
     "category": "basics",
     "situation": "When the owner asks whether an agent keeps working after they close the app or shut their computer"
   },
   {
     "id": "any-024",
+    "kind": "documentation",
     "agent": "any",
     "category": "how_to_ask",
     "situation": "When the owner wants a recurring or timed job and asks which agent can run it and how to set it up"
   },
   {
     "id": "any-025",
+    "kind": "documentation",
     "agent": "any",
     "category": "use_cases",
     "situation": "When choosing which agent to hand a personal errand such as a booking, an order, or a ticket purchase"
+  },
+  {
+    "id": "muse-t01",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "how_to_ask",
+    "situation": "When you change the budget after Muse has already compared products"
+  },
+  {
+    "id": "muse-t02",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "how_to_ask",
+    "situation": "When only one part of a plan needs to change"
+  },
+  {
+    "id": "muse-t03",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "failures_and_recovery",
+    "situation": "When you ask for a summary after changing details more than once"
+  },
+  {
+    "id": "muse-t04",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "how_to_ask",
+    "situation": "When you want to go back to an earlier version in the same chat"
+  },
+  {
+    "id": "muse-t05",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "use_cases",
+    "situation": "When you run two research tasks at once and redirect one of them"
+  },
+  {
+    "id": "muse-t06",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "failures_and_recovery",
+    "situation": "When you need sources you can check in a comparison of venues"
+  },
+  {
+    "id": "muse-t07",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "failures_and_recovery",
+    "situation": "When Muse compares a web page with a PDF of rules"
+  },
+  {
+    "id": "muse-t08",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "how_to_ask",
+    "situation": "When you want to fix one sentence in a text"
+  },
+  {
+    "id": "muse-t09",
+    "kind": "tested",
+    "agent": "Meta Muse",
+    "category": "use_cases",
+    "situation": "When you need the same text in two languages and want to copy only one"
   }
 ]

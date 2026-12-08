@@ -1,6 +1,6 @@
 # Sample records
 
-One record per product and category, exactly as they appear in the full set.
+One documentation record per product and category, then the free records of things we tried once in Meta Muse. All are exactly as they appear in the full set.
 
 ### muse-001 — When explaining what Muse is.
 
@@ -245,3 +245,23 @@ Meta Muse: Meta's example tasks for its browser are booking appointments, making
 
 Sources: <https://www.meta.com/en-gb/help/superintelligence/2124746764949121/>, <https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/>, <https://support.google.com/gemini/answer/16821166?hl=en>, <https://www.pickle.com/help/start/what-is-pickle>, <https://claude.com/resources/articles/claude-duet> · last verified 2026-12-07
 Based on records: muse-047, dots-068, gemini-021, pickle-053, duet-056
+
+### muse-t03 — When you ask for a summary after changing details more than once
+
+**What we saw (tried once, 2026-12-08):** We set up a made-up event, sent two changes, and asked for a short handover note. The note had the new quantity and the right next step, but it still showed the original day and time instead of the changed one.
+
+**Tip (our suggestion):** Check dates, times, and quantities against your own last messages before you pass a summary on. In the request, list the final values you expect to see.
+
+**Not checked:** How often this happens. We saw it once, and we do not know the cause.
+
+Meta Muse · tried by an assistant operated by the publisher, not a person · not from an official page
+
+### muse-t05 — When you run two research tasks at once and redirect one of them
+
+**What we saw (tried once, 2026-12-08):** We started two public lookups in two side chats and narrowed only the first one while both showed a stop control. The first chat answered the narrowed question, the second gave its original table, and we saw no mixing of the two topics in the replies.
+
+**Tip (our suggestion):** Use one side chat per task and put each correction in the chat it belongs to.
+
+**Not checked:** Whether the tasks truly ran at the same moment. Meta's help page says Muse keeps context across main and side chats, so do not treat side chats as private from each other.
+
+Meta Muse · tried by an assistant operated by the publisher, not a person · not from an official page

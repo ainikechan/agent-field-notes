@@ -1,39 +1,51 @@
 {
   "name": "Personal AI Agent Usage Records",
   "version": "2026-12-09",
-  "what_this_is": "Short records on using personal AI agents, each summarising one point from official public documentation in our own words, with the source URL and the date we last read it. Editorial suggestions are kept in a separate 'tip' field.",
-  "what_this_is_not": "Not independently tested on real accounts. Not affiliated with or endorsed by the companies named. Products change quickly, so check last_verified and the source before relying on a record.",
-  "total_records": 349,
+  "what_this_is": "Short records on using personal AI agents, in two kinds. 349 documentation records each summarise one point from official public documentation in our own words, with the source URL and the date we last read it. 9 tested records say what we saw when we tried something once in Meta Muse. Editorial suggestions are kept in a separate 'tip' field.",
+  "what_this_is_not": "The documentation records were not tested on real accounts. Only the tested records, all on Meta Muse, come from use, and one try does not show how often something happens. Not affiliated with or endorsed by the companies named. Products change quickly, so check last_verified and the source before relying on a record.",
+  "how_tested": "An assistant operated by the publisher used Muse in the web app, in new side chats, with made-up scenarios, on 7 and 8 December 2026. Each item was seen once. No purchases, bookings, messages, or connected apps were involved. Results can differ by account, region, language, and date.",
+  "total_records": 358,
+  "records_by_kind": {
+    "documentation": 349,
+    "tested": 9
+  },
   "records_by_agent": {
     "Meta Muse": 52,
     "ChatGPT dots": 85,
     "Gemini Tasks": 71,
     "Pickle": 59,
     "Claude Duet": 57,
-    "Cross-agent comparisons": 25
+    "Cross-agent comparisons": 25,
+    "Meta Muse test notes": 9
   },
   "records_by_category": {
     "basics": 86,
     "permissions_and_payments": 69,
-    "how_to_ask": 37,
-    "failures_and_recovery": 63,
+    "how_to_ask": 41,
+    "failures_and_recovery": 66,
     "safety": 70,
-    "use_cases": 24
+    "use_cases": 26
   },
   "oldest_last_verified": "2026-12-07",
   "newest_last_verified": "2026-12-09",
   "audited_records": 217,
   "record_fields": {
     "id": "stable identifier",
+    "kind": "'documentation' (summary of an official page) or 'tested' (what we saw when we tried it once)",
     "agent": "product the record is about, or 'any' for cross-agent comparisons",
     "category": "one of: basics, permissions_and_payments, how_to_ask, failures_and_recovery, safety, use_cases",
     "situation": "when the record applies",
-    "fact": "what the official source states, in our own words",
-    "tip": "our suggestion, or null; never part of the source",
-    "source_url": "page the fact was read from",
-    "source_title": "title of that page",
-    "last_verified": "date the page was last read",
-    "audited": "true if a second, independent model re-checked the fact against the source"
+    "fact": "documentation only: what the official source states, in our own words",
+    "tip": "our suggestion, or null; never part of the source or of what we saw",
+    "source_url": "documentation only: page the fact was read from",
+    "source_title": "documentation only: title of that page",
+    "last_verified": "documentation only: date the page was last read",
+    "audited": "documentation only: true if a second, independent model re-checked the fact against the source",
+    "observed": "tested only: what we saw",
+    "not_checked": "tested only: what this try does not show",
+    "tested_on": "tested only: date of the try",
+    "times_tried": "tested only: always 1 so far",
+    "tested_by": "tested only: who tried it"
   },
   "free_files": [
     "index.json",
@@ -49,12 +61,14 @@
     "pickle.json",
     "claude-duet.json",
     "cross-agent.json",
+    "tested-meta-muse.json",
     "meta-muse.md",
     "chatgpt-dots.md",
     "gemini-tasks.md",
     "pickle.md",
     "claude-duet.md",
-    "cross-agent.md"
+    "cross-agent.md",
+    "tested-meta-muse.md"
   ],
   "price": "3.00 USD, one-time",
   "purchase": "https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00",
