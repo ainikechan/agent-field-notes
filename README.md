@@ -103,7 +103,7 @@ An assistant operated by the publisher used Muse in the web app, in new side cha
 
 **Updates.** We aim to re-read the sources and publish a new version about once a month. That is a goal, not a guarantee. What you are buying is the version available on the day you pay, plus whatever updates follow.
 
-**Refunds.** If the files are not what this page describes, or you could not open them, [open an issue](https://github.com/tegnike/agent-field-notes/issues) within 14 days of paying and we will refund you. Please do not post card or payment details in an issue.
+**Refunds.** If the files are not what this page describes, or you could not open them, [open an issue](https://github.com/ainikechan/agent-field-notes/issues) within 14 days of paying and we will refund you. Please do not post card or payment details in an issue.
 
 **Lost the address?** Open an issue and we will arrange a way to confirm your purchase.
 
@@ -140,4 +140,4 @@ The files in this repository may be used and quoted freely with a link back here
 
 ## Contact
 
-Questions, corrections, and refund requests: [https://github.com/tegnike/agent-field-notes/issues](https://github.com/tegnike/agent-field-notes/issues)
+Questions, corrections, and refund requests: [https://github.com/ainikechan/agent-field-notes/issues](https://github.com/ainikechan/agent-field-notes/issues)
