@@ -744,6 +744,84 @@
     "situation": "When the owner asks to see or delete a specific thing the dot remembers"
   },
   {
+    "id": "dots-073",
+    "agent": "ChatGPT dots",
+    "category": "basics",
+    "situation": "When the owner wants to give their dot its own email address"
+  },
+  {
+    "id": "dots-074",
+    "agent": "ChatGPT dots",
+    "category": "basics",
+    "situation": "When choosing the address for a dot's email"
+  },
+  {
+    "id": "dots-075",
+    "agent": "ChatGPT dots",
+    "category": "how_to_ask",
+    "situation": "When handing a dot a task by email"
+  },
+  {
+    "id": "dots-076",
+    "agent": "ChatGPT dots",
+    "category": "safety",
+    "situation": "When a dot is copied on an email thread with other people"
+  },
+  {
+    "id": "dots-077",
+    "agent": "ChatGPT dots",
+    "category": "failures_and_recovery",
+    "situation": "When a dot did not act on an email the owner sent it"
+  },
+  {
+    "id": "dots-078",
+    "agent": "ChatGPT dots",
+    "category": "failures_and_recovery",
+    "situation": "When email from the owner's custom domain never reaches the dot"
+  },
+  {
+    "id": "dots-079",
+    "agent": "ChatGPT dots",
+    "category": "permissions_and_payments",
+    "situation": "When the owner asks a dot to email someone new from its own address"
+  },
+  {
+    "id": "dots-080",
+    "agent": "ChatGPT dots",
+    "category": "safety",
+    "situation": "When the owner wants to check or delete what went through the dot's email"
+  },
+  {
+    "id": "dots-081",
+    "agent": "ChatGPT dots",
+    "category": "basics",
+    "situation": "When the owner asks whether recipients can tell that an email came from a dot"
+  },
+  {
+    "id": "dots-082",
+    "agent": "ChatGPT dots",
+    "category": "permissions_and_payments",
+    "situation": "When an Enterprise admin decides what members' dots may do"
+  },
+  {
+    "id": "dots-083",
+    "agent": "ChatGPT dots",
+    "category": "failures_and_recovery",
+    "situation": "When a member leaves a workspace and their dot has to be shut down"
+  },
+  {
+    "id": "dots-084",
+    "agent": "ChatGPT dots",
+    "category": "safety",
+    "situation": "When other people in Slack mention or message the owner's dot"
+  },
+  {
+    "id": "dots-085",
+    "agent": "ChatGPT dots",
+    "category": "failures_and_recovery",
+    "situation": "When signing in with 1Password does not go through"
+  },
+  {
     "id": "gemini-001",
     "agent": "Gemini Tasks",
     "category": "basics",
@@ -1098,6 +1176,78 @@
     "situation": "When an owner wants to limit what task memory keeps"
   },
   {
+    "id": "gemini-060",
+    "agent": "Gemini Tasks",
+    "category": "basics",
+    "situation": "When the owner wants to save reusable instructions as a Gemini skill"
+  },
+  {
+    "id": "gemini-061",
+    "agent": "Gemini Tasks",
+    "category": "how_to_ask",
+    "situation": "When Gemini does not pick up a skill on its own"
+  },
+  {
+    "id": "gemini-062",
+    "agent": "Gemini Tasks",
+    "category": "how_to_ask",
+    "situation": "When moving a skill from Claude or GitHub to Gemini"
+  },
+  {
+    "id": "gemini-063",
+    "agent": "Gemini Tasks",
+    "category": "failures_and_recovery",
+    "situation": "When uploading a skill to Gemini fails with an error"
+  },
+  {
+    "id": "gemini-064",
+    "agent": "Gemini Tasks",
+    "category": "permissions_and_payments",
+    "situation": "When sharing a Gemini skill with other people"
+  },
+  {
+    "id": "gemini-065",
+    "agent": "Gemini Tasks",
+    "category": "basics",
+    "situation": "When a Gemini task should work on files on a Mac"
+  },
+  {
+    "id": "gemini-066",
+    "agent": "Gemini Tasks",
+    "category": "safety",
+    "situation": "When connecting Mac folders that hold important or shared files"
+  },
+  {
+    "id": "gemini-067",
+    "agent": "Gemini Tasks",
+    "category": "basics",
+    "situation": "When the owner wants to run tasks on their Mac from a phone"
+  },
+  {
+    "id": "gemini-068",
+    "agent": "Gemini Tasks",
+    "category": "permissions_and_payments",
+    "situation": "When limiting which Mac apps Gemini may open and use"
+  },
+  {
+    "id": "gemini-069",
+    "agent": "Gemini Tasks",
+    "category": "use_cases",
+    "situation": "When the owner wants Gemini to sort, edit, or share Google Photos"
+  },
+  {
+    "id": "gemini-070",
+    "agent": "Gemini Tasks",
+    "category": "basics",
+    "situation": "When comparing how much Gemini use each Google AI plan allows"
+  },
+  {
+    "id": "gemini-071",
+    "agent": "Gemini Tasks",
+    "category": "failures_and_recovery",
+    "situation": "When the Gemini usage limit is reached in the middle of work"
+  },
+  {
     "id": "pickle-001",
     "agent": "Pickle",
     "category": "basics",
@@ -1434,6 +1584,24 @@
     "situation": "When the user is in Japan and asks about Pickle plans"
   },
   {
+    "id": "pickle-057",
+    "agent": "Pickle",
+    "category": "basics",
+    "situation": "When talking to Pickle by voice from Chat"
+  },
+  {
+    "id": "pickle-058",
+    "agent": "Pickle",
+    "category": "safety",
+    "situation": "When someone the owner does not know has their Pickle contact the owner's Pickle"
+  },
+  {
+    "id": "pickle-059",
+    "agent": "Pickle",
+    "category": "failures_and_recovery",
+    "situation": "When the owner wants to stop their Pickle from talking with someone's Pickle"
+  },
+  {
     "id": "duet-001",
     "agent": "Claude Duet",
     "category": "basics",
@@ -1768,6 +1936,12 @@
     "agent": "Claude Duet",
     "category": "use_cases",
     "situation": "When considering Claude Duet for personal errands"
+  },
+  {
+    "id": "duet-057",
+    "agent": "Claude Duet",
+    "category": "basics",
+    "situation": "When asked how often Claude Duet looks at connected accounts"
   },
   {
     "id": "any-001",

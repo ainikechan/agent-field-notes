@@ -42,7 +42,7 @@ Source: [How your Muse agent browses the web](https://www.meta.com/en-gb/help/su
 
 A dot is a proactive assistant inside ChatGPT that takes a goal plus context and keeps working on it between conversations. It has its own cloud computer, works across the apps the user connects, starts with context from ChatGPT memory, and can reach out with updates. The user decides what it may do on its own, reviews its work, and can pause it at any time.
 
-Source: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · last verified 2026-12-07
+Source: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · last verified 2026-12-09
 
 ### dots-027 — When the owner already has plugins connected in ChatGPT and adds a dot
 
@@ -50,13 +50,13 @@ Plugin permissions are shared across dots, ChatGPT, ChatGPT Work, and Codex, so 
 
 **Tip (editorial, not from the source):** Review the existing plugin connections when a dot is created, since it inherits them without a separate grant.
 
-Source: [Dots privacy, security, and safety FAQs](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs) · last verified 2026-12-07
+Source: [Dots privacy, security, and safety FAQs](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs) · last verified 2026-12-09
 
 ### dots-018 — When giving a dot a new task
 
 The user describes what they want and shares the details the dot needs; the page's examples are reviewing a calendar, researching a topic, or setting a reminder for later. Replying in the conversation adds information or changes the request. Files and photos are attached with + in the conversation.
 
-Source: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · last verified 2026-12-07
+Source: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · last verified 2026-12-09
 
 ### dots-042 — When a Wallet checkout result is unclear, fails, or leaves a pending charge
 
@@ -64,7 +64,7 @@ Source: [Getting started with your dot](https://help.openai.com/en/articles/2000
 
 **Tip (editorial, not from the source):** Do not repeat a purchase just because the conversation showed an error; confirm with the merchant first to avoid a duplicate order.
 
-Source: [Making purchases with ChatGPT Wallet](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet) · last verified 2026-12-07
+Source: [Making purchases with ChatGPT Wallet](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet) · last verified 2026-12-09
 
 ### dots-013 — When deciding what is appropriate to send to the dot by text message
 
@@ -72,67 +72,67 @@ Texts to a dot pass through Linq, a third-party messaging provider, so the conve
 
 **Tip (editorial, not from the source):** Keep the lack of end-to-end encryption in mind when choosing what to send by text.
 
-Source: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · last verified 2026-12-07
+Source: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · last verified 2026-12-09
 
 ### dots-067 — When looking for everyday, personal things a dot can watch for
 
 The December 2, 2026 announcement gives everyday examples: catching an unexpected increase in an internet bill and looking for a better deal, and noticing that a recently bought TV is on sale for $300 cheaper, checking the store's price-match policy, and starting a refund request once the user approves. Others are watching for apartments across websites that match a budget and preferences, and spotting a scheduling conflict at a volunteer event and helping rearrange shifts.
 
-Source: [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) · last verified 2026-12-07
+Source: [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) · last verified 2026-12-09
 
 ### gemini-001 — When checking whether an owner can use tasks in Gemini at all
 
 Assigning tasks requires being 18 or over, signing in with a personal Google Account (work or school accounts are not supported for now), and having History on. Tasks are available wherever Gemini Apps are supported except the European Economic Area, Nigeria, Switzerland, and the United Kingdom. They work only in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at gemini.google.com.
 
-Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-07
+Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-09
 
 ### gemini-028 — When Gemini asks for permission inside a task thread
 
 The choices, which vary by feature, are Don't allow, Allow or Allow once (this step only), Allow for this chat (the rest of the current thread, only for connected Google products), and Always allow (the current and all future task threads, which also updates the saved setting). Chat-level permissions are reset by deleting the task thread or starting a new one.
 
-Source: [Manage browser & app permissions for tasks in Gemini](https://support.google.com/gemini/answer/18766567?hl=en) · last verified 2026-12-07
+Source: [Manage browser & app permissions for tasks in Gemini](https://support.google.com/gemini/answer/18766567?hl=en) · last verified 2026-12-09
 
 ### gemini-022 — When an owner does not know how to begin with tasks and skills
 
 Entering "set up," "get started," or "interview me" in a task gets conversational help with setting up the first skills and tasks.
 
-Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-07
+Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-09
 
 ### gemini-037 — When a new schedule cannot be created or resumed
 
 The limit on active schedules for tasks is 50 with Google AI Pro or Ultra and 10 with Google AI Plus or without a subscription. After reaching it, the user must pause or delete an existing schedule before creating or resuming another.
 
-Source: [Create & manage schedules for tasks in Gemini](https://support.google.com/gemini/answer/17094710?hl=en) · last verified 2026-12-07
+Source: [Create & manage schedules for tasks in Gemini](https://support.google.com/gemini/answer/17094710?hl=en) · last verified 2026-12-09
 
 ### gemini-050 — When a task needs a password or card number
 
 The page says not to enter sign-in info, payment details, or other sensitive info directly into the task thread. If such details are needed, the user should take control of Gemini's browser or the local browser and enter them directly on the webpage.
 
-Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-07
+Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-09
 
 ### gemini-018 — When suggesting what to hand off as a task
 
 The page's examples include summarizing or archiving newsletters and unsubscribing from email lists, creating an urgent to-do list after a vacation, monitoring flight and hotel prices and alerting when they drop within a budget, pulling research with cited sources into downloadable files, and a custom news digest.
 
-Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-07
+Source: [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en) · last verified 2026-12-09
 
 ### pickle-001 — When the owner asks what Pickle is and who can use it
 
 Pickle is an app built around the user's own AI character, called their Pickle, which they can chat with, hand tasks to, and connect to the apps they use. It remembers what it learns over time, and those memories can be read, edited and deleted in Bubbles on the Pickle's profile. The page states that Pickle is only for people 18 and older.
 
-Source: [What is Pickle?](https://www.pickle.com/help/start/what-is-pickle) · last verified 2026-12-07
+Source: [What is Pickle?](https://www.pickle.com/help/start/what-is-pickle) · last verified 2026-12-09
 
 ### pickle-017 — When Pickle is about to spend money
 
 Before doing anything that costs money, Pickle shows what it is buying and for how much, and pays only within what the user has agreed to. Requests for approval appear as chat cards with Approve and Decline buttons. The page tells the user to check the items, amount and date before tapping.
 
-Source: [How does Pickle check before paying?](https://pickle.com/help/tasks/confirm-before-payment) · last verified 2026-12-07
+Source: [How does Pickle check before paying?](https://pickle.com/help/tasks/confirm-before-payment) · last verified 2026-12-09
 
 ### pickle-011 — When handing a new task to Pickle
 
 A task is started by saying what is wanted in Chat in ordinary words; Pickle asks only for details it really needs, such as the number of people or the date, and shows options when there is a choice. Before going ahead it shows a card with what it will do and under what conditions, answered with the card's buttons. The task then appears as a task card, keeps going even if the app is closed, and ends with Pickle reporting the result (for bookings, with a confirmation link or the confirmation screen).
 
-Source: [Give your Pickle a task](https://www.pickle.com/help/tasks/delegate) · last verified 2026-12-07
+Source: [Give your Pickle a task](https://www.pickle.com/help/tasks/delegate) · last verified 2026-12-09
 
 ### pickle-028 — When Pickle stops replying or a scheduled job did not run
 
@@ -140,37 +140,37 @@ When the weekly limit is reached, Chat shows a notice that this week's usage lim
 
 **Tip (editorial, not from the source):** Before relying on a scheduled run late in the week, confirm that usage is left.
 
-Source: [How does the usage limit work?](https://www.pickle.com/help/credits/usage-credits) · last verified 2026-12-07
+Source: [How does the usage limit work?](https://www.pickle.com/help/credits/usage-credits) · last verified 2026-12-09
 
 ### pickle-037 — When the owner is about to type a password or card number into the chat
 
 The task page says not to type passwords or card details in the chat and to enter them in the secure card instead. It also states that Pickle can make mistakes and that the user should check what is on the cards and the results.
 
-Source: [Give your Pickle a task](https://www.pickle.com/help/tasks/delegate) · last verified 2026-12-07
+Source: [Give your Pickle a task](https://www.pickle.com/help/tasks/delegate) · last verified 2026-12-09
 
 ### pickle-053 — When looking for everyday errands Pickle is described as handling
 
 The overview page gives these examples: booking a restaurant or doctor's appointment, getting show tickets, signing up for a trial class, ordering items, requesting returns, canceling recurring payments, and calling a landlord or a customer service center.
 
-Source: [What is Pickle?](https://www.pickle.com/help/start/what-is-pickle) · last verified 2026-12-07
+Source: [What is Pickle?](https://www.pickle.com/help/start/what-is-pickle) · last verified 2026-12-09
 
 ### duet-001 — When explaining what Claude Duet is
 
 Claude Duet is a research preview of Claude that you message the way you would message a person, by typing or recording a voice message. It works in the apps you have connected and runs on its own computer in the cloud, so it can keep working after you close the app.
 
-Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-07
+Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-09
 
 ### duet-019 — When asking which actions need the owner's approval
 
 Claude Duet is designed to show you what it is about to do and wait for your approval before sending a message, making a payment, signing a document, or deleting anything. If you cannot approve right away, it finishes the rest of the task and brings the approval back to you later.
 
-Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-07
+Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-09
 
 ### duet-032 — When handing Claude Duet a task
 
 You can describe a task in a short message, and Claude Duet works out which apps to use and what steps to take in the background. You receive a notification when the task is complete or needs your review.
 
-Source: [Introducing Claude Duet](https://claude.com/resources/articles/claude-duet) · last verified 2026-12-07
+Source: [Introducing Claude Duet](https://claude.com/resources/articles/claude-duet) · last verified 2026-12-09
 
 ### duet-006 — When someone joined the waitlist or accepted an invitation but still cannot get in
 
@@ -178,19 +178,19 @@ Access is tied to the email address given on the waitlist, and the help article 
 
 **Tip (editorial, not from the source):** Check that the waitlist email, the Claude account, and the phone's Apple or Google account all use the same address.
 
-Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-07
+Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-09
 
 ### duet-045 — When Claude Duet reads email or web pages written by other people
 
 Content written by others, such as email and web pages, can contain instructions meant to mislead Claude Duet, which is called prompt injection. It is built to treat what it reads as information and to act on what you ask, but the help article says no defense is perfect, which is one reason consequential actions need your approval.
 
-Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-07
+Source: [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · last verified 2026-12-09
 
 ### duet-053 — When looking for business tasks Claude Duet is described as handling
 
 The launch announcement says Claude Duet can use the over 6,000 connectors and plugins in the Claude Marketplace. Its examples include checking Intuit QuickBooks or Stripe for unpaid invoices and drafting reminders, preparing and running payroll in Gusto, drafting a job posting and posting it to LinkedIn once you edit and approve, and helping prepare agreements and send them for review and signature through Docusign. Others are drafting follow-up emails from HubSpot contact and deal history, turning a product launch into a social campaign in Canva, and setting up and managing a Shopify store.
 
-Source: [Introducing Claude Duet](https://claude.com/resources/articles/claude-duet) · last verified 2026-12-07
+Source: [Introducing Claude Duet](https://claude.com/resources/articles/claude-duet) · last verified 2026-12-09
 
 ### any-019 — When checking whether the owner's country, age, and plan qualify for each agent
 

@@ -1,6 +1,6 @@
 # Agent Field Notes: Personal AI Agent Usage Records
 
-320 short, source-linked records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-07.
+349 short, source-linked records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-09.
 
 Each record covers one point from the product's official public documentation, written in our own words, with the page it came from and the date we last read it.
 
@@ -15,7 +15,7 @@ Each record covers one point from the product's official public documentation, w
   "tip": "Review the existing plugin connections when a dot is created, since it inherits them without a separate grant.",
   "source_url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
   "source_title": "Dots privacy, security, and safety FAQs",
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-09",
   "agent": "ChatGPT dots",
   "audited": true
 }
@@ -25,9 +25,9 @@ Each record covers one point from the product's official public documentation, w
 
 | | Where | What |
 |---|---|---|
-| Free | this repository | [`index.json`](index.json) (counts and format), [`toc.json`](toc.json) (the situation line of all 320 records), and [`sample/`](sample/) (36 full records: one per product and category) |
-| Free | [the website](https://agentfieldnotes.pages.dev/) | the same 36 full records as pages, the situation line and official source of all 320 records, and a search endpoint |
-| Paid, $3.00 USD, one-time | [https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00](https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00) | all 320 records as JSON (one combined file and one per product) and as Markdown |
+| Free | this repository | [`index.json`](index.json) (counts and format), [`toc.json`](toc.json) (the situation line of all 349 records), and [`sample/`](sample/) (36 full records: one per product and category) |
+| Free | [the website](https://agentfieldnotes.pages.dev/) | the same 36 full records as pages, the situation line and official source of all 349 records, and a search endpoint |
+| Paid, $3.00 USD, one-time | [https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00](https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00) | all 349 records as JSON (one combined file and one per product) and as Markdown |
 
 The sample records are taken from the full set unchanged, so they show exactly what you get.
 
@@ -36,12 +36,12 @@ The sample records are taken from the full set unchanged, so they show exactly w
 | Product | Records |
 |---|---|
 | Meta Muse | 52 |
-| ChatGPT dots | 72 |
-| Gemini Tasks | 59 |
-| Pickle | 56 |
-| Claude Duet | 56 |
+| ChatGPT dots | 85 |
+| Gemini Tasks | 71 |
+| Pickle | 59 |
+| Claude Duet | 57 |
 | Cross-agent comparisons | 25 |
-| **Total** | **320** |
+| **Total** | **349** |
 
 Categories: basics, permissions and payments, how to ask, failures and recovery, safety, and use cases.
 
@@ -58,7 +58,7 @@ The cross-agent records put the five products side by side on one question, such
 
 - Every record was written from a page that was actually opened and read on the `last_verified` date.
 - `fact` holds only what the page states. Anything we suggest ourselves goes in `tip`, so you can tell the two apart. `tip` is `null` when we have nothing to add.
-- The records for ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet were then re-checked one by one against their source page by a second model from a different company. 219 records were confirmed as written and carry `"audited": true`. 23 were found to overstate the page or to mix in a claim from another page; those were rewritten, and they carry `"audited": false` because the rewrite was not checked again. Records added after that check are marked `false` as well.
+- The records for ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet were then re-checked one by one against their source page by a second model from a different company. 217 records were confirmed as written and carry `"audited": true`. 23 were found to overstate the page or to mix in a claim from another page; those were rewritten, and they carry `"audited": false` because the rewrite was not checked again. Records added after that check, or rewritten because the source page changed, are marked `false` as well.
 - The Meta Muse records were read in a browser, because Meta's help centre does not serve its text to plain HTTP clients. They were not re-checked by a second model and carry `"audited": false`.
 - The cross-agent records were checked against the records they are built from, not against the pages again. They carry `"audited": false`.
 - Where two official pages disagree, the record says so instead of picking a side.

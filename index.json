@@ -1,28 +1,28 @@
 {
   "name": "Personal AI Agent Usage Records",
-  "version": "2026-12-07",
+  "version": "2026-12-09",
   "what_this_is": "Short records on using personal AI agents, each summarising one point from official public documentation in our own words, with the source URL and the date we last read it. Editorial suggestions are kept in a separate 'tip' field.",
   "what_this_is_not": "Not independently tested on real accounts. Not affiliated with or endorsed by the companies named. Products change quickly, so check last_verified and the source before relying on a record.",
-  "total_records": 320,
+  "total_records": 349,
   "records_by_agent": {
     "Meta Muse": 52,
-    "ChatGPT dots": 72,
-    "Gemini Tasks": 59,
-    "Pickle": 56,
-    "Claude Duet": 56,
+    "ChatGPT dots": 85,
+    "Gemini Tasks": 71,
+    "Pickle": 59,
+    "Claude Duet": 57,
     "Cross-agent comparisons": 25
   },
   "records_by_category": {
-    "basics": 77,
-    "permissions_and_payments": 65,
-    "how_to_ask": 34,
-    "failures_and_recovery": 56,
-    "safety": 65,
-    "use_cases": 23
+    "basics": 86,
+    "permissions_and_payments": 69,
+    "how_to_ask": 37,
+    "failures_and_recovery": 63,
+    "safety": 70,
+    "use_cases": 24
   },
   "oldest_last_verified": "2026-12-07",
-  "newest_last_verified": "2026-12-07",
-  "audited_records": 219,
+  "newest_last_verified": "2026-12-09",
+  "audited_records": 217,
   "record_fields": {
     "id": "stable identifier",
     "agent": "product the record is about, or 'any' for cross-agent comparisons",

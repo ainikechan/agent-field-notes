@@ -79,7 +79,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "ChatGPT dots",
     "audited": true
   },
@@ -91,7 +91,7 @@
     "tip": "Review the existing plugin connections when a dot is created, since it inherits them without a separate grant.",
     "source_url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
     "source_title": "Dots privacy, security, and safety FAQs",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "ChatGPT dots",
     "audited": true
   },
@@ -103,7 +103,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "ChatGPT dots",
     "audited": true
   },
@@ -115,7 +115,7 @@
     "tip": "Do not repeat a purchase just because the conversation showed an error; confirm with the merchant first to avoid a duplicate order.",
     "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
     "source_title": "Making purchases with ChatGPT Wallet",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "ChatGPT dots",
     "audited": false
   },
@@ -127,7 +127,7 @@
     "tip": "Keep the lack of end-to-end encryption in mind when choosing what to send by text.",
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "ChatGPT dots",
     "audited": true
   },
@@ -139,7 +139,7 @@
     "tip": null,
     "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
     "source_title": "Bringing dots to more people in ChatGPT",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "ChatGPT dots",
     "audited": true
   },
@@ -151,7 +151,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Gemini Tasks",
     "audited": true
   },
@@ -163,7 +163,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/18766567?hl=en",
     "source_title": "Manage browser & app permissions for tasks in Gemini",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Gemini Tasks",
     "audited": true
   },
@@ -175,7 +175,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Gemini Tasks",
     "audited": true
   },
@@ -187,7 +187,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094710?hl=en",
     "source_title": "Create & manage schedules for tasks in Gemini",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Gemini Tasks",
     "audited": true
   },
@@ -199,7 +199,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Gemini Tasks",
     "audited": true
   },
@@ -211,7 +211,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Gemini Tasks",
     "audited": true
   },
@@ -223,7 +223,7 @@
     "tip": null,
     "source_url": "https://www.pickle.com/help/start/what-is-pickle",
     "source_title": "What is Pickle?",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Pickle",
     "audited": true
   },
@@ -235,7 +235,7 @@
     "tip": null,
     "source_url": "https://pickle.com/help/tasks/confirm-before-payment",
     "source_title": "How does Pickle check before paying?",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Pickle",
     "audited": true
   },
@@ -247,7 +247,7 @@
     "tip": null,
     "source_url": "https://www.pickle.com/help/tasks/delegate",
     "source_title": "Give your Pickle a task",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Pickle",
     "audited": true
   },
@@ -259,7 +259,7 @@
     "tip": "Before relying on a scheduled run late in the week, confirm that usage is left.",
     "source_url": "https://www.pickle.com/help/credits/usage-credits",
     "source_title": "How does the usage limit work?",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Pickle",
     "audited": false
   },
@@ -271,7 +271,7 @@
     "tip": null,
     "source_url": "https://www.pickle.com/help/tasks/delegate",
     "source_title": "Give your Pickle a task",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Pickle",
     "audited": true
   },
@@ -283,7 +283,7 @@
     "tip": null,
     "source_url": "https://www.pickle.com/help/start/what-is-pickle",
     "source_title": "What is Pickle?",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Pickle",
     "audited": true
   },
@@ -295,7 +295,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Claude Duet",
     "audited": true
   },
@@ -307,7 +307,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Claude Duet",
     "audited": true
   },
@@ -319,7 +319,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Claude Duet",
     "audited": true
   },
@@ -331,7 +331,7 @@
     "tip": "Check that the waitlist email, the Claude account, and the phone's Apple or Google account all use the same address.",
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Claude Duet",
     "audited": true
   },
@@ -343,7 +343,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Claude Duet",
     "audited": true
   },
@@ -355,7 +355,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-09",
     "agent": "Claude Duet",
     "audited": true
   },
