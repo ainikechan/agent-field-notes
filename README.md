@@ -9,6 +9,16 @@ There are two kinds:
 
 **Website:** <https://agentfieldnotes.pages.dev/> lets you browse every record by product and topic, with a link to the official page behind each documentation record. The tested records are on [their own page](https://agentfieldnotes.pages.dev/tested/). To search the records, call `https://agentfieldnotes.pages.dev/api/search?q=approve+purchase` (JSON). For a plain-text overview, read <https://agentfieldnotes.pages.dev/llms.txt>.
 
+Free answers on the website, each a full page:
+
+- [Why didn't my ChatGPT dot act on my email?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-did-not-act-on-email/)
+- [How do I give my ChatGPT dot its own email address, and who sees its replies?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-own-email-address/)
+- [Why won't Gemini accept my SKILL.md or a skill I exported from Claude?](https://agentfieldnotes.pages.dev/questions/gemini-skill-upload-error/)
+- [Why didn't my Gemini scheduled task run?](https://agentfieldnotes.pages.dev/questions/gemini-scheduled-task-did-not-run/)
+- [ChatGPT dot setup fails with "Couldn't finish setting up your dot" or 403 "Account is not accessible": what can I do?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-setup-account-is-not-accessible/)
+- Tested: [Meta Muse summary showed the old date and time after we changed them](https://agentfieldnotes.pages.dev/records/muse-t03/)
+- Tested: [Two Meta Muse research tasks in two side chats, with one redirected](https://agentfieldnotes.pages.dev/records/muse-t05/)
+
 A documentation record:
 
 ```json
