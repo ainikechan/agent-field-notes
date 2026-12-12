@@ -1,6 +1,6 @@
 {
   "name": "Personal AI Agent Usage Records",
-  "version": "2026-12-09",
+  "version": "2026-12-12",
   "what_this_is": "Short records on using personal AI agents, in two kinds. 349 documentation records each summarise one point from official public documentation in our own words, with the source URL and the date we last read it. 9 tested records say what we saw when we tried something once in Meta Muse. Editorial suggestions are kept in a separate 'tip' field.",
   "what_this_is_not": "The documentation records were not tested on real accounts. Only the tested records, all on Meta Muse, come from use, and one try does not show how often something happens. Not affiliated with or endorsed by the companies named. Products change quickly, so check last_verified and the source before relying on a record.",
   "how_tested": "An assistant operated by the publisher used Muse in the web app, in new side chats, with made-up scenarios, on 7 and 8 December 2026. Each item was seen once. No purchases, bookings, messages, or connected apps were involved. Results can differ by account, region, language, and date.",
