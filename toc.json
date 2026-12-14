@@ -809,7 +809,7 @@
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
-    "situation": "When a dot made a mistake or took an action the owner did not intend"
+    "situation": "When a dot made a routine mistake or is partway through an action the owner did not intend"
   },
   {
     "id": "dots-065",
@@ -957,6 +957,34 @@
     "agent": "ChatGPT dots",
     "category": "failures_and_recovery",
     "situation": "When signing in with 1Password does not go through"
+  },
+  {
+    "id": "dots-086",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "failures_and_recovery",
+    "situation": "When a dot ignored a request to stop or did something the owner had not approved"
+  },
+  {
+    "id": "dots-087",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "failures_and_recovery",
+    "situation": "When a card cannot be removed from Wallet or the owner wants Wallet frozen"
+  },
+  {
+    "id": "dots-088",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "basics",
+    "situation": "When a Business user's dot email address contains random digits, or the workspace owner wants it shorter"
+  },
+  {
+    "id": "dots-089",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "failures_and_recovery",
+    "situation": "When the owner paid for ChatGPT Plus or Pro but the account still shows the Free plan"
   },
   {
     "id": "gemini-001",
@@ -1894,21 +1922,21 @@
     "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
-    "situation": "When someone on a Team plan asks about Claude Duet"
+    "situation": "When someone on a Team or Enterprise plan asks about Claude Duet"
   },
   {
     "id": "duet-005",
     "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
-    "situation": "When joining the waitlist and setting up the app"
+    "situation": "When getting the Claude Duet app and signing in"
   },
   {
     "id": "duet-006",
     "kind": "documentation",
     "agent": "Claude Duet",
     "category": "failures_and_recovery",
-    "situation": "When someone joined the waitlist or accepted an invitation but still cannot get in"
+    "situation": "When someone cannot get into Claude Duet"
   },
   {
     "id": "duet-007",
@@ -2266,6 +2294,48 @@
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When asked how often Claude Duet looks at connected accounts"
+  },
+  {
+    "id": "duet-058",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "safety",
+    "situation": "When taking control of Claude Duet's cloud browser and handing it back"
+  },
+  {
+    "id": "duet-059",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "permissions_and_payments",
+    "situation": "When deciding which steps Claude Duet may take without asking"
+  },
+  {
+    "id": "duet-060",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "how_to_ask",
+    "situation": "When setting up reminders or recurring work, or pausing Claude Duet's background work"
+  },
+  {
+    "id": "duet-061",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "basics",
+    "situation": "When an owner manages Claude Duet for a Team plan"
+  },
+  {
+    "id": "duet-062",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "safety",
+    "situation": "When deleting Claude Duet data for yourself or for a Team organization"
+  },
+  {
+    "id": "duet-063",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "basics",
+    "situation": "When asking Claude Duet to work with projects, Claude Code sessions, or Cowork tasks"
   },
   {
     "id": "any-001",

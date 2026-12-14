@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-14
+
+368 records, up from 358. 359 are documentation records: Meta Muse 52, ChatGPT dots 89, Gemini Tasks 71, Pickle 59, Claude Duet 63, cross-agent comparisons 25. The 9 tested records on Meta Muse are unchanged.
+
+- Claude Duet left research preview on December 10, 2026. Rewrote the Duet records that described the waitlist, the five launch countries, the plans, the devices, model choice, usage limits, browser control, payments setup, and data deletion. Added 6 Duet records (duet-058 to duet-063): taking control of its cloud browser and handing it back, "Allow once" and standing rules, reminders and routines, Team plan settings, deleting Duet data, and working with projects, Claude Code, and Cowork.
+- Added 4 ChatGPT dots records (dots-086 to dots-089): when a dot ignored a stop or acted without approval, removing a card or freezing Wallet, the numbers in a Business dot's email address, and a Plus or Pro charge on an account that still shows Free. Corrected dots records whose pages changed, including the dot's own email address (now on Pro and Business, Plus coming soon), 1Password in the cloud browser, and Wallet support.
+- Corrected gemini-012 (tasks appear in the sidebar only with History on) and the cross-agent comparisons that mention these changes.
+- Re-read the official pages for ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. The Meta help pages still could not be opened, so Meta Muse and cross-agent records keep their earlier date.
+- The site search (`/api/search` and the MCP `search_records` tool) now also returns the free question pages that match, under `questions`. Each question in `llms-full.txt` now starts with the address of its page.
+- Rewritten and new records have not been through the second check against the source. They are marked `"audited": false`.
+
 ## 2026-12-09
 
 358 records, up from 320. 349 are documentation records: Meta Muse 52, ChatGPT dots 85, Gemini Tasks 71, Pickle 59, Claude Duet 57, cross-agent comparisons 25. The other 9 are a new kind, described next.

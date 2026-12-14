@@ -85,7 +85,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -98,7 +98,7 @@
     "tip": "Review the existing plugin connections when a dot is created, since it inherits them without a separate grant.",
     "source_url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
     "source_title": "Dots privacy, security, and safety FAQs",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -111,7 +111,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -120,11 +120,11 @@
     "id": "dots-042",
     "category": "failures_and_recovery",
     "situation": "When a Wallet checkout result is unclear, fails, or leaves a pending charge",
-    "fact": "'Ready to check out' means the user's approval is complete; it does not confirm that the merchant placed the order. If a checkout expires or the dot stops responding, the page says to check the order status and to contact the merchant when the result is unclear before trying again. If a payment fails and a pending charge is still visible, it says to ask the card issuer about the hold. Wallet may not be able to complete checkout at every store.",
+    "fact": "'Ready to check out' means the user's approval is complete; it does not confirm that the merchant placed the order. If a checkout expires or the dot stops responding, the page says to look at the merchant's receipt or order status, ask the merchant when the result is unclear, and not retry until the outcome is known; OpenAI Support comes in if the merchant cannot confirm a payment approved in ChatGPT. If checkout failed but a pending charge shows, the merchant is asked whether the order went through and the card issuer about the hold. Wallet may not be able to complete checkout at every store.",
     "tip": "Do not repeat a purchase just because the conversation showed an error; confirm with the merchant first to avoid a duplicate order.",
     "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
     "source_title": "Making purchases with ChatGPT Wallet",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": false
@@ -133,14 +133,14 @@
     "id": "dots-013",
     "category": "safety",
     "situation": "When deciding what is appropriate to send to the dot by text message",
-    "fact": "Texts to a dot pass through Linq, a third-party messaging provider, so the conversation is not end-to-end encrypted between the user and the dot, even over iMessage or RCS. Linq does not retain message contents after delivery but may keep limited delivery information such as timestamps and delivery status, and OpenAI stores the texts as part of the dot's conversations in ChatGPT. Texting is one-on-one only (no group texts) and does not give the dot or OpenAI access to the user's other text conversations.",
+    "fact": "Texts to a dot pass through Linq, a third-party messaging provider, so the conversation is not end-to-end encrypted between the user and the dot, even over iMessage or RCS. With RCS, even the leg between the phone and Linq can lack end-to-end encryption when the carrier does not support it or it has not been set up yet. Linq does not retain message contents after delivery but may keep limited delivery information such as timestamps and delivery status, and OpenAI stores the texts as part of the dot's conversations in ChatGPT. Texting is one-on-one only (no group texts) and does not give the dot or OpenAI access to the user's other text conversations.",
     "tip": "Keep the lack of end-to-end encryption in mind when choosing what to send by text.",
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "ChatGPT dots",
-    "audited": true
+    "audited": false
   },
   {
     "id": "dots-067",
@@ -150,7 +150,7 @@
     "tip": null,
     "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
     "source_title": "Bringing dots to more people in ChatGPT",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -163,7 +163,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -176,7 +176,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/18766567?hl=en",
     "source_title": "Manage browser & app permissions for tasks in Gemini",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -189,7 +189,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -202,7 +202,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094710?hl=en",
     "source_title": "Create & manage schedules for tasks in Gemini",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -215,7 +215,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -228,7 +228,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -315,27 +315,31 @@
     "id": "duet-001",
     "category": "basics",
     "situation": "When explaining what Claude Duet is",
-    "fact": "Claude Duet is a research preview of Claude that you message the way you would message a person, by typing or recording a voice message. It works in the apps you have connected and runs on its own computer in the cloud, so it can keep working after you close the app.",
+    "fact": "Claude Duet is an app where you message Claude as you would a person, by typing or sending a voice message, and Claude can begin work before you ask. It acts in the apps you have connected, runs on its own computer in the cloud so work continues after you close the app, tells you when it needs something from you, and is designed to ask before important actions such as sending an email or paying. Anthropic's launch article carries a note that Claude Duet came out of research preview on December 10, 2026.",
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
+    "source_urls": [
+      "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "https://claude.com/resources/articles/claude-duet"
+    ],
     "kind": "documentation",
     "agent": "Claude Duet",
-    "audited": true
+    "audited": false
   },
   {
     "id": "duet-019",
     "category": "permissions_and_payments",
     "situation": "When asking which actions need the owner's approval",
-    "fact": "Claude Duet is designed to show you what it is about to do and wait for your approval before sending a message, making a payment, signing a document, or deleting anything. If you cannot approve right away, it finishes the rest of the task and brings the approval back to you later.",
+    "fact": "Claude Duet is designed to show you what it is about to do and wait for your approval before important actions such as sending an email or making a payment. If you cannot approve right away, it carries on with other parts of the task and brings the approval back to you later.",
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Claude Duet",
-    "audited": true
+    "audited": false
   },
   {
     "id": "duet-032",
@@ -345,7 +349,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -353,15 +357,15 @@
   {
     "id": "duet-006",
     "category": "failures_and_recovery",
-    "situation": "When someone joined the waitlist or accepted an invitation but still cannot get in",
-    "fact": "Access is tied to the email address given on the waitlist, and the help article lists a mismatch between that address and the Claude account, or the Google or Apple account on the phone, as a reason for not having access. After accepting an invitation, the app can take a few minutes to become available.",
-    "tip": "Check that the waitlist email, the Claude account, and the phone's Apple or Google account all use the same address.",
+    "situation": "When someone cannot get into Claude Duet",
+    "fact": "The help article gives four reasons for not having access: the account is on the Free plan; the paid plan is billed in the UK, Switzerland, or the EEA; the account is on an Enterprise plan, where the organization has to request private beta access from sales; or the account is on a Team plan whose organization has not turned Claude Duet on yet, in which case an owner needs to turn it on.",
+    "tip": "Check the country the paid plan is billed in, not where the person lives or is travelling.",
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Claude Duet",
-    "audited": true
+    "audited": false
   },
   {
     "id": "duet-045",
@@ -371,7 +375,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -384,7 +388,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-14",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -393,8 +397,8 @@
     "id": "any-019",
     "category": "basics",
     "situation": "When checking whether the owner's country, age, and plan qualify for each agent",
-    "fact": "Meta Muse: the app and website are not yet available everywhere, some features may be missing in a given area, and Muse is free with a usage limit. ChatGPT dots: ChatGPT Pro and Plus include dots for users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland; the help article describes Plus access as 'Rolling out gradually'. Gemini Tasks: tasks require being 18 or over, a personal Google Account, and History on, and are available wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK. Pickle: it is only for people 18 and older and a plan is required to chat and give tasks, except that the Japanese help page says every account in Japan is free; its records list no supported countries. Claude Duet: it needs a Pro, Max, or Ultra plan, an invitation, and a Claude account in the US, India, Indonesia, Brazil, or Japan according to the Get started article, while the older Link and Shop Pay articles describe the US only; Team and Enterprise plans are not included.",
-    "tip": "For an owner in the EEA, the UK, or Switzerland, the records list dots as supported and Gemini tasks as excluded.",
+    "fact": "Meta Muse: the app and website are not yet available everywhere, some features may be missing in a given area, and Muse is free with a usage limit. ChatGPT dots: ChatGPT Pro and Plus include dots for users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland; the help article describes Plus access as 'Rolling out gradually'. Gemini Tasks: tasks require being 18 or over, a personal Google Account, and History on, and are available wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK. Pickle: it is only for people 18 and older and a plan is required to chat and give tasks, except that the Japanese help page says every account in Japan is free; its records list no supported countries. Claude Duet: it needs a Pro, Max, Ultra, or Team plan (with no waitlist) and is available in 153 countries depending on where the paid plan is billed, excluding plans billed in the UK, Switzerland, or the EEA; Enterprise organizations can request a private beta, and its Link and Shop Pay payments are US only.",
+    "tip": "For an owner in the EEA, the UK, or Switzerland, the records list dots as supported and Gemini tasks and Claude Duet as excluded.",
     "based_on": [
       "muse-002",
       "muse-004",
@@ -405,7 +409,8 @@
       "pickle-056",
       "duet-002",
       "duet-003",
-      "duet-004"
+      "duet-004",
+      "duet-006"
     ],
     "source_urls": [
       "https://www.meta.com/en-gb/help/superintelligence/2188553592054114/",
@@ -415,7 +420,8 @@
       "https://www.pickle.com/help/start/what-is-pickle",
       "https://www.pickle.com/help/credits/plans",
       "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-      "https://claude.com/product/claude-duet"
+      "https://claude.com/product/claude-duet",
+      "https://claude.com/resources/articles/claude-duet"
     ],
     "last_verified": "2026-12-07",
     "kind": "documentation",
@@ -461,7 +467,7 @@
     "id": "any-024",
     "category": "how_to_ask",
     "situation": "When the owner wants a recurring or timed job and asks which agent can run it and how to set it up",
-    "fact": "Meta Muse: the user tells Muse what to be reminded about and when, and scheduled tasks and reminders are listed under Upcoming; its records do not detail recurrence options. ChatGPT dots: the user asks the dot to set a reminder or run a recurring check, and Scheduled in ChatGPT lists the tasks and lets the user change a task's schedule. Gemini Tasks: with Google AI Pro or Ultra a schedule can be time-based (once, hourly, daily, weekly, monthly, or yearly), a Gmail monitor, or a topic monitor, with up to 50 active schedules; without a subscription or with Google AI Plus a task can run up to once a day in a general time window, with up to 10 active schedules. Pickle: the user tells Pickle in Chat what to do and when, to run once or repeat daily, weekly, or monthly, and manages it under Scheduled with Pause, Edit, Delete, and History. Claude Duet: its records describe a morning look across email and calendar, checks of accounts at set intervals, and 'routines that run while you are away', but not how a user creates a schedule.",
+    "fact": "Meta Muse: the user tells Muse what to be reminded about and when, and scheduled tasks and reminders are listed under Upcoming; its records do not detail recurrence options. ChatGPT dots: the user asks the dot to set a reminder or run a recurring check, and Scheduled in ChatGPT lists the tasks and lets the user change a task's schedule. Gemini Tasks: with Google AI Pro or Ultra a schedule can be time-based (once, hourly, daily, weekly, monthly, or yearly), a Gmail monitor, or a topic monitor, with up to 50 active schedules; without a subscription or with Google AI Plus a task can run up to once a day in a general time window, with up to 10 active schedules. Pickle: the user tells Pickle in Chat what to do and when, to run once or repeat daily, weekly, or monthly, and manages it under Scheduled with Pause, Edit, Delete, and History. Claude Duet: the user asks in a message for a reminder or for a task to repeat on a schedule, such as a weekly Friday-afternoon list, asks it to stop a routine that is no longer needed, and can pause all scheduled tasks in settings; it also sends a morning brief and checks connected apps every few hours.",
     "tip": "For runs triggered by an event (a matching email or a news topic), only the Gemini records describe such a trigger, and they say monitors are not ideal for time-critical alerts.",
     "based_on": [
       "muse-034",
@@ -474,7 +480,8 @@
       "pickle-014",
       "duet-010",
       "duet-022",
-      "duet-038"
+      "duet-038",
+      "duet-060"
     ],
     "source_urls": [
       "https://www.meta.com/en-gb/help/superintelligence/1385290430137537/",
@@ -494,8 +501,8 @@
     "id": "any-013",
     "category": "failures_and_recovery",
     "situation": "When a task reaches a step only a human can do, such as a CAPTCHA, a verification code, or a manual sign-in",
-    "fact": "Meta Muse: the user can tap 'Open browser' to watch and select 'Take control of the browser' to pause what Muse is doing; its records do not mention CAPTCHAs. ChatGPT dots: the user selects Take over or Take control to operate the cloud browser and Return control to hand it back, and may need to provide an authentication code or take over to complete a security check. Gemini Tasks: for a remote-browser task the user clicks View live, then Take over task, and hands back with Go back to Gemini; steps such as signing in pause the task until the user takes over. Pickle: for a CAPTCHA that does not clear on its own, or a password the user would rather type, it hands over its browser (Open Browser, then I'm done); for a verification code or an approval on the phone it usually asks in chat, and a saved 2FA secret key lets it generate the code itself. Claude Duet: during the research preview the user cannot watch it work in its browser or take over the browser; passwords are typed into a form in the Claude app, and if a site blocks it from paying the user may need to finish the purchase themselves.",
-    "tip": "For sites that depend on CAPTCHAs or manual checks, note that the Claude Duet records describe no browser takeover, unlike the other four.",
+    "fact": "Meta Muse: the user can tap 'Open browser' to watch and select 'Take control of the browser' to pause what Muse is doing; its records do not mention CAPTCHAs. ChatGPT dots: the user selects Take over or Take control to operate the cloud browser and Return control to hand it back, and may need to provide an authentication code or take over to complete a security check. Gemini Tasks: for a remote-browser task the user clicks View live, then Take over task, and hands back with Go back to Gemini; steps such as signing in pause the task until the user takes over. Pickle: for a CAPTCHA that does not clear on its own, or a password the user would rather type, it hands over its browser (Open Browser, then I'm done); for a verification code or an approval on the phone it usually asks in chat, and a saved 2FA secret key lets it generate the code itself. Claude Duet: the user can take control of its cloud browser when asked or while it has a site open, and if a site asks for a human check it asks the user whether to take control or cancel; on hand-back Claude can read what is on the page, including unsubmitted form input, so the help article says to use the secure sign-in prompt for passwords, and if a site blocks it from paying the user may need to finish the purchase themselves.",
+    "tip": "For sites that depend on CAPTCHAs or manual checks, all five records describe the user stepping in; on Claude Duet, clear or submit sensitive form fields before handing the browser back.",
     "based_on": [
       "muse-030",
       "dots-020",
@@ -506,7 +513,8 @@
       "pickle-029",
       "duet-013",
       "duet-039",
-      "duet-046"
+      "duet-046",
+      "duet-058"
     ],
     "source_urls": [
       "https://www.meta.com/en-gb/help/superintelligence/2124746764949121/",
@@ -528,7 +536,7 @@
     "id": "any-007",
     "category": "safety",
     "situation": "When the owner asks whether the AI model or the merchant sees their real card number",
-    "fact": "Meta Muse: with Link by Stripe a one-time card number is issued for each purchase, so the real card number stays private. ChatGPT dots: after approval Wallet generates a payment token with its own card number, security code, and expiration date, so the actual card details are not shared with the business or the agent, and card details are entered only in the secure card form, not in chat. Gemini Tasks: Gemini may use a virtual card number for a purchase, and the user is told not to enter payment details in the task thread but directly on the webpage after taking control of the browser. Pickle: the card number and CVC are encrypted on the phone, stored in the Vault, and hidden in the results the AI receives, while the last four digits, expiration date, name on card, and postal code can be read by Pickle; its privacy article adds that at the moment of entry the unencrypted value passes through Pickle's worker process and a remote browser hosted by Kernel. Claude Duet: through Link or Shop Pay it can see the last four digits, expiration date, and billing address, but not full card or bank account numbers.",
+    "fact": "Meta Muse: with Link by Stripe a one-time card number is issued for each purchase, so the real card number stays private. ChatGPT dots: after approval Wallet generates a payment token with its own card number, security code, and expiration date, so the actual card details are not shared with the business or the agent, and card details are entered only in the secure card form, not in chat. Gemini Tasks: Gemini may use a virtual card number for a purchase, and the user is told not to enter payment details in the task thread but directly on the webpage after taking control of the browser. Pickle: the card number and CVC are encrypted on the phone, stored in the Vault, and hidden in the results the AI receives, while the last four digits, expiration date, name on card, and postal code can be read by Pickle; its privacy article adds that at the moment of entry the unencrypted value passes through Pickle's worker process and a remote browser hosted by Kernel. Claude Duet: through Link or Shop Pay it can see the last four digits of saved payment methods and the billing address, but not full card or bank account numbers.",
     "tip": "On any of these products, card numbers go into the product's secure form or wallet, not into the chat.",
     "based_on": [
       "muse-020",
