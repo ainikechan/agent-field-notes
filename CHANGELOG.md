@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-15
+
+The 368 records are unchanged.
+
+- Added a free question page on [whether the Pickle app has an API or MCP, and which apps it connects to](https://agentfieldnotes.pages.dev/questions/pickle-api-mcp-and-app-connections/).
+- The site search now lists matching question pages before records, puts free records first when scores are equal, and returns the free records on the product you named when nothing matches.
+
 ## 2026-12-14
 
 368 records, up from 358. 359 are documentation records: Meta Muse 52, ChatGPT dots 89, Gemini Tasks 71, Pickle 59, Claude Duet 63, cross-agent comparisons 25. The 9 tested records on Meta Muse are unchanged.
