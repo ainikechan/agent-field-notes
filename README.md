@@ -1,6 +1,6 @@
 # Agent Field Notes: Personal AI Agent Usage Records
 
-368 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-15.
+368 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-16.
 
 There are two kinds:
 
@@ -19,6 +19,8 @@ Free answers on the website, each a full page:
 - [Does the Pickle app have an API or MCP, and which apps can it connect to?](https://agentfieldnotes.pages.dev/questions/pickle-api-mcp-and-app-connections/)
 - Tested: [Meta Muse summary showed the old date and time after we changed them](https://agentfieldnotes.pages.dev/records/muse-t03/)
 - Tested: [Two Meta Muse research tasks in two side chats, with one redirected](https://agentfieldnotes.pages.dev/records/muse-t05/)
+
+**Agent skill (free):** [`skills/personal-agent-help`](skills/personal-agent-help/SKILL.md) teaches an agent to look up a problem with one of these products: it calls the search above, reads the free answer, and confirms it on the official page. It needs no key and no purchase. It sends the search words to this website, and tells the agent to leave private details out. Copy the folder into your agent's skills folder, or run `npx skills add ainikechan/agent-field-notes`.
 
 A documentation record:
 

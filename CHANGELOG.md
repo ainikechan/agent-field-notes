@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-16
+
+Still 368 records.
+
+- Added a free [agent skill](skills/personal-agent-help/SKILL.md) that looks up a problem with one of the five products through the site search and confirms the answer on the official page.
+- Rewrote duet-016 and corrected any-018: the limit resets given during the Claude Duet research preview expired on December 15, 2026.
+- Updated the question page on [a ChatGPT dot that cannot be set up](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-setup-account-is-not-accessible/) with a newly reported case, where the request succeeds (201) but setup never finishes.
+
 ## 2026-12-15
 
 The 368 records are unchanged.

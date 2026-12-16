@@ -2006,7 +2006,7 @@
     "kind": "documentation",
     "agent": "Claude Duet",
     "category": "basics",
-    "situation": "When usage limits run low while trying Claude Duet"
+    "situation": "When counting on a limit reset that was given during the Claude Duet research preview"
   },
   {
     "id": "duet-017",
