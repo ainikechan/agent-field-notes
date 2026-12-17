@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-17
+
+Still 368 records.
+
+- Added a free question page: [Does Meta's Muse support MCP, and how does it connect to other apps?](https://agentfieldnotes.pages.dev/questions/meta-muse-mcp-and-connectors/) We read all 20 articles in Meta's Muse Help Centre on December 17, 2026; none mentions MCP.
+- Rewrote duet-061: Claude Duet is on by default for Team plans from December 17, 2026, so the tip now says what to check when a Team member still cannot see it.
+
 ## 2026-12-16
 
 Still 368 records.
