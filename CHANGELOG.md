@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-18
+
+369 records.
+
+- ChatGPT dots email now reaches Plus too, and on Plus, Pro, and Business a dot can start emails to other people and read their replies. Rewrote dots-073, dots-074, dots-075, dots-076, dots-078, dots-079, dots-080, and the email part of any-022 to match OpenAI's help page as read on December 18, 2026, and added dots-090 (when other people can email the dot).
+- Updated the free question pages [How do I give my ChatGPT dot its own email address?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-own-email-address/) and [Why didn't my ChatGPT dot act on my email?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-did-not-act-on-email/) for the same changes and the stricter rules for mail from your own domain (DKIM).
+- Updated [ChatGPT dot setup fails with a 403](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-setup-account-is-not-accessible/) with the forum reports up to December 17, 2026, including one setup error that was fixed by switching the desktop app from Codex to ChatGPT. There is still no reported fix for the 403 itself.
+- dots-007: the dot's messaging handle is separate from its email address.
+
 ## 2026-12-17
 
 Still 368 records.

@@ -987,6 +987,13 @@
     "situation": "When the owner paid for ChatGPT Plus or Pro but the account still shows the Free plan"
   },
   {
+    "id": "dots-090",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "safety",
+    "situation": "When people other than the owner can email the dot"
+  },
+  {
     "id": "gemini-001",
     "kind": "documentation",
     "agent": "Gemini Tasks",

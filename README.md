@@ -1,10 +1,10 @@
 # Agent Field Notes: Personal AI Agent Usage Records
 
-368 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-17.
+369 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-18.
 
 There are two kinds:
 
-- **359 documentation records.** Each covers one point from the product's official public documentation, written in our own words, with the page it came from and the date we last read it.
+- **360 documentation records.** Each covers one point from the product's official public documentation, written in our own words, with the page it came from and the date we last read it.
 - **9 tested records, on Meta Muse only.** Each says what we saw when we tried something once, when we tried it, and what we did not check. They were tried by an assistant operated by the publisher, not by a person.
 
 **Website:** <https://agentfieldnotes.pages.dev/> lets you browse every record by product and topic, with a link to the official page behind each documentation record. The tested records are on [their own page](https://agentfieldnotes.pages.dev/tested/). To search the records, call `https://agentfieldnotes.pages.dev/api/search?q=approve+purchase` (JSON). For a plain-text overview, read <https://agentfieldnotes.pages.dev/llms.txt>.
@@ -63,9 +63,9 @@ A tested record:
 
 | | Where | What |
 |---|---|---|
-| Free | this repository | [`index.json`](index.json) (counts and format), [`toc.json`](toc.json) (the situation line of all 368 records), and [`sample/`](sample/) (38 full records: 36 documentation records, one per product and category, and 2 tested records) |
-| Free | [the website](https://agentfieldnotes.pages.dev/) | the same 38 full records as pages, the situation line of all 368 records, the official source of each documentation record, and a search endpoint |
-| Paid, $3.00 USD, one-time | [https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00](https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00) | all 368 records as JSON (one combined file and one per product) and as Markdown |
+| Free | this repository | [`index.json`](index.json) (counts and format), [`toc.json`](toc.json) (the situation line of all 369 records), and [`sample/`](sample/) (38 full records: 36 documentation records, one per product and category, and 2 tested records) |
+| Free | [the website](https://agentfieldnotes.pages.dev/) | the same 38 full records as pages, the situation line of all 369 records, the official source of each documentation record, and a search endpoint |
+| Paid, $3.00 USD, one-time | [https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00](https://buy.stripe.com/00wbJ00VBckSc9Y8fB3gk00) | all 369 records as JSON (one combined file and one per product) and as Markdown |
 
 The sample records are taken from the full set unchanged, so they show exactly what you get.
 
@@ -74,13 +74,13 @@ The sample records are taken from the full set unchanged, so they show exactly w
 | Product | Records |
 |---|---|
 | Meta Muse | 52 |
-| ChatGPT dots | 89 |
+| ChatGPT dots | 90 |
 | Gemini Tasks | 71 |
 | Pickle | 59 |
 | Claude Duet | 63 |
 | Cross-agent comparisons | 25 |
 | Meta Muse test notes | 9 |
-| **Total** | **368** |
+| **Total** | **369** |
 
 Categories: basics, permissions and payments, how to ask, failures and recovery, safety, and use cases.
 
@@ -88,7 +88,7 @@ The cross-agent records put the five products side by side on one question, such
 
 ## What this is not
 
-- **Mostly not tested.** Only the 9 tested records, all on Meta Muse, come from using a product. Every `fact` in the other 359 is a summary of what an official page says, and we did not run tasks to confirm it.
+- **Mostly not tested.** Only the 9 tested records, all on Meta Muse, come from using a product. Every `fact` in the other 360 is a summary of what an official page says, and we did not run tasks to confirm it.
 - **Not a measurement.** Each tested record was seen once. It does not show how often something happens or that it will happen to you.
 - **Not secret knowledge.** The official pages behind the documentation records are public and free to read. What you pay for is that the points are collected, split into small records, dated, and checked against the page.
 - **Not affiliated** with Meta, OpenAI, Google, Pickle, Anthropic, or Stripe, and not endorsed by them.
@@ -98,7 +98,7 @@ The cross-agent records put the five products side by side on one question, such
 
 - Every documentation record was written from a page that was actually opened and read on the `last_verified` date.
 - `fact` holds only what the page states. Anything we suggest ourselves goes in `tip`, so you can tell the two apart. `tip` is `null` when we have nothing to add.
-- The records for ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet were then re-checked one by one against their source page by a second model from a different company. 181 records were confirmed as written and carry `"audited": true`. 18 were found to overstate the page or to mix in a claim from another page; those were rewritten, and they carry `"audited": false` because the rewrite was not checked again. Records added after that check, or rewritten because the source page changed, are marked `false` as well.
+- The records for ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet were then re-checked one by one against their source page by a second model from a different company. 180 records were confirmed as written and carry `"audited": true`. 18 were found to overstate the page or to mix in a claim from another page; those were rewritten, and they carry `"audited": false` because the rewrite was not checked again. Records added after that check, or rewritten because the source page changed, are marked `false` as well.
 - The Meta Muse documentation records were read in a browser, because Meta's help centre does not serve its text to plain HTTP clients. They were not re-checked by a second model and carry `"audited": false`.
 - The cross-agent records were checked against the records they are built from, not against the pages again. They carry `"audited": false`.
 - Where two official pages disagree, the record says so instead of picking a side.
