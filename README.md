@@ -1,6 +1,6 @@
 # Agent Field Notes: Personal AI Agent Usage Records
 
-369 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-19.
+369 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-20.
 
 There are two kinds:
 
@@ -18,6 +18,7 @@ Free answers on the website, each a full page:
 - [ChatGPT dot setup fails with "Couldn't finish setting up your dot" or a 403 such as "Account is not accessible": what can I do?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-setup-account-is-not-accessible/)
 - [Does the Pickle app have an API or MCP, and which apps can it connect to?](https://agentfieldnotes.pages.dev/questions/pickle-api-mcp-and-app-connections/)
 - [Does Meta's Muse support MCP, and how does it connect to other apps?](https://agentfieldnotes.pages.dev/questions/meta-muse-mcp-and-connectors/)
+- [How do scheduled tasks work in the Pickle app, and why did one not run?](https://agentfieldnotes.pages.dev/questions/pickle-scheduled-tasks/)
 - Tested: [Meta Muse summary showed the old date and time after we changed them](https://agentfieldnotes.pages.dev/records/muse-t03/)
 - Tested: [Two Meta Muse research tasks in two side chats, with one redirected](https://agentfieldnotes.pages.dev/records/muse-t05/)
 
