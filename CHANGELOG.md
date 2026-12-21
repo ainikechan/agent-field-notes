@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-21
+
+374 records (365 summaries of official pages, 9 test notes).
+
+- Gemini: added gemini-072 to gemini-076 on the new Gemini agent (Agent in the sidebar): who can use it, proactive updates, background tasks and approvals, deleting the agent chat, and Daily Brief moving into it. Rewrote gemini-028, gemini-029, and gemini-030: Google now sets actions of Workspace and some other Google apps to "Allow" by default, "Always allow" saves "Allow", and "Allow for this chat" is gone.
+- ChatGPT dots: dots-034 notes that OpenAI marks ChatGPT Wallet as temporarily unavailable (no date given). Rewrote dots-009 (Apple Watch, in-app calls, who can text), dots-005 (Plus now includes dots; shared Plus allowance), and dots-016 (dot email on Plus).
+- Claude Duet: Link now works in the US, Brazil, Canada, Japan, Mexico, and Singapore (duet-003, duet-028, any-001, any-019). Also duet-002 and duet-006 (no waitlist; a waitlist for the UK, Switzerland, and the EEA), duet-046 (saved logins), and duet-062 (deleting data turns off "Always allow" for saved logins).
+- Pickle: small wording changes in pickle-032 and pickle-044.
+- Re-read all 52 Meta Muse records against Meta's help pages; none needed changes. last_verified is now 2026-12-21 for every record whose sources were all read today.
+- Added a free question page: [Can a script or another AI agent hand a task to ChatGPT dots, Claude Duet, Gemini, Meta Muse, or Pickle?](https://agentfieldnotes.pages.dev/questions/hand-a-task-to-a-personal-ai-agent-from-a-script/) Updated [Why didn't my Gemini scheduled task run?](https://agentfieldnotes.pages.dev/questions/gemini-scheduled-task-did-not-run/) for schedules made in the agent chat.
+
 ## 2026-12-18
 
 369 records.

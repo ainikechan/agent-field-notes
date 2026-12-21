@@ -1491,6 +1491,41 @@
     "situation": "When the Gemini usage limit is reached in the middle of work"
   },
   {
+    "id": "gemini-072",
+    "kind": "documentation",
+    "agent": "Gemini Tasks",
+    "category": "basics",
+    "situation": "When an owner asks what the Gemini agent (Agent in the sidebar) is and who can use it"
+  },
+  {
+    "id": "gemini-073",
+    "kind": "documentation",
+    "agent": "Gemini Tasks",
+    "category": "basics",
+    "situation": "When an owner wants to change or stop the proactive updates the Gemini agent sends"
+  },
+  {
+    "id": "gemini-074",
+    "kind": "documentation",
+    "agent": "Gemini Tasks",
+    "category": "permissions_and_payments",
+    "situation": "When following or approving work the Gemini agent does in the background"
+  },
+  {
+    "id": "gemini-075",
+    "kind": "documentation",
+    "agent": "Gemini Tasks",
+    "category": "safety",
+    "situation": "When an owner wants to delete the Gemini agent chat or turn task mode off while using Agent"
+  },
+  {
+    "id": "gemini-076",
+    "kind": "documentation",
+    "agent": "Gemini Tasks",
+    "category": "basics",
+    "situation": "When an owner uses Daily Brief or asks how the Gemini agent counts against limits"
+  },
+  {
     "id": "pickle-001",
     "kind": "documentation",
     "agent": "Pickle",

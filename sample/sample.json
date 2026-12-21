@@ -7,7 +7,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1331373868832401/",
     "source_title": "How to get started with Muse",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -20,7 +20,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1436362127544482/",
     "source_title": "How Muse works with payments",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -33,7 +33,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1331373868832401/",
     "source_title": "How to get started with Muse",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -46,7 +46,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/2124746764949121/",
     "source_title": "How your Muse agent browses the web",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -59,7 +59,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1385290430137537/",
     "source_title": "How Muse works with your guidance and approval",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -72,7 +72,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/2124746764949121/",
     "source_title": "How your Muse agent browses the web",
-    "last_verified": "2026-12-07",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -85,7 +85,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -98,7 +98,7 @@
     "tip": "Review the existing plugin connections when a dot is created, since it inherits them without a separate grant.",
     "source_url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
     "source_title": "Dots privacy, security, and safety FAQs",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -111,7 +111,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -124,7 +124,7 @@
     "tip": "Do not repeat a purchase just because the conversation showed an error; confirm with the merchant first to avoid a duplicate order.",
     "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
     "source_title": "Making purchases with ChatGPT Wallet",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": false
@@ -137,7 +137,7 @@
     "tip": "Keep the lack of end-to-end encryption in mind when choosing what to send by text.",
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": false
@@ -150,7 +150,7 @@
     "tip": null,
     "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
     "source_title": "Bringing dots to more people in ChatGPT",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -163,7 +163,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -172,14 +172,14 @@
     "id": "gemini-028",
     "category": "permissions_and_payments",
     "situation": "When Gemini asks for permission inside a task thread",
-    "fact": "The choices, which vary by feature, are Don't allow, Allow or Allow once (this step only), Allow for this chat (the rest of the current thread, only for connected Google products), and Always allow (the current and all future task threads, which also updates the saved setting). Chat-level permissions are reset by deleting the task thread or starting a new one.",
-    "tip": null,
+    "fact": "The choices, which vary by feature, are Don't allow (Gemini stops that action), Allow or Allow once (this step only; Gemini asks again next time), and Always allow (the current and all future task threads; it also changes the saved setting to \"Allow\"). The page no longer lists an \"Allow for this chat\" choice; the December 14 version of the page still did.",
+    "tip": "Choose Always allow only for an action the owner is happy to have done without a question in every later task; it changes the saved setting, not just this thread.",
     "source_url": "https://support.google.com/gemini/answer/18766567?hl=en",
     "source_title": "Manage browser & app permissions for tasks in Gemini",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Gemini Tasks",
-    "audited": true
+    "audited": false
   },
   {
     "id": "gemini-022",
@@ -189,7 +189,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -202,7 +202,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094710?hl=en",
     "source_title": "Create & manage schedules for tasks in Gemini",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -215,7 +215,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -228,7 +228,7 @@
     "tip": null,
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
     "source_title": "Manage your tasks & workflows in Gemini Apps",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Gemini Tasks",
     "audited": true
@@ -319,7 +319,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "source_urls": [
       "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
       "https://claude.com/resources/articles/claude-duet"
@@ -336,7 +336,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": false
@@ -349,7 +349,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -358,11 +358,11 @@
     "id": "duet-006",
     "category": "failures_and_recovery",
     "situation": "When someone cannot get into Claude Duet",
-    "fact": "The help article gives four reasons for not having access: the account is on the Free plan; the paid plan is billed in the UK, Switzerland, or the EEA; the account is on an Enterprise plan, where the organization has to request private beta access from sales; or the account is on a Team plan whose organization has not turned Claude Duet on yet, in which case an owner needs to turn it on.",
+    "fact": "The help article gives four reasons for not having access: the account is on the Free plan; the paid plan is billed in the UK, Switzerland, or the EEA; the account is on an Enterprise plan, where the organization has to request private beta access from sales; or the account is on a Team plan whose organization has not turned Claude Duet on yet, in which case an owner needs to turn it on. For the UK, Switzerland, and the EEA, the article adds that people there can join a waitlist in the meantime.",
     "tip": "Check the country the paid plan is billed in, not where the person lives or is travelling.",
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": false
@@ -375,7 +375,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -388,7 +388,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -397,7 +397,7 @@
     "id": "any-019",
     "category": "basics",
     "situation": "When checking whether the owner's country, age, and plan qualify for each agent",
-    "fact": "Meta Muse: the app and website are not yet available everywhere, some features may be missing in a given area, and Muse is free with a usage limit. ChatGPT dots: ChatGPT Pro and Plus include dots for users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland; the help article describes Plus access as 'Rolling out gradually'. Gemini Tasks: tasks require being 18 or over, a personal Google Account, and History on, and are available wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK. Pickle: it is only for people 18 and older and a plan is required to chat and give tasks, except that the Japanese help page says every account in Japan is free; its records list no supported countries. Claude Duet: it needs a Pro, Max, Ultra, or Team plan (with no waitlist) and is available in 153 countries depending on where the paid plan is billed, excluding plans billed in the UK, Switzerland, or the EEA; Enterprise organizations can request a private beta, and its Link and Shop Pay payments are US only.",
+    "fact": "Meta Muse: the app and website are not yet available everywhere, some features may be missing in a given area, and Muse is free with a usage limit. ChatGPT dots: ChatGPT Pro and Plus include dots for users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland; the help article describes Plus access as 'Rolling out gradually'. Gemini Tasks: tasks require being 18 or over, a personal Google Account, and History on, and are available wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK. Pickle: it is only for people 18 and older and a plan is required to chat and give tasks, except that the Japanese help page says every account in Japan is free; its records list no supported countries. Claude Duet: it needs a Pro, Max, Ultra, or Team plan (with no waitlist) and is available in 153 countries depending on where the paid plan is billed, excluding plans billed in the UK, Switzerland, or the EEA; Enterprise organizations can request a private beta, and its Link payments work in six countries (the US, Brazil, Canada, Japan, Mexico, Singapore) while Shop Pay is US only.",
     "tip": "For an owner in the EEA, the UK, or Switzerland, the records list dots as supported and Gemini tasks and Claude Duet as excluded.",
     "based_on": [
       "muse-002",
@@ -432,8 +432,8 @@
     "id": "any-001",
     "category": "permissions_and_payments",
     "situation": "When the owner asks how each agent pays for a purchase and whether that payment method is open to them",
-    "fact": "Meta Muse: Meta recommends Link by Stripe, which issues a one-time card number per purchase; the other path is Muse logging in to the user's merchant account with credentials from the Secure Credential Store and paying with a card saved there, and purchasing ability can vary by location, merchant, and checkout flow. ChatGPT dots: ChatGPT Wallet is for eligible Plus and Pro users in the United States who have a dot and takes eligible US-issued American Express, Chase, Mastercard, or Visa cards; a dot can also pay with a card the user has saved on a merchant's website. Gemini Tasks: purchases need a payment method saved to Google Wallet and require being 18 or over and in the US, with a personal Google Account and History on. Pickle: it pays with a card the user saves to the Vault or, with Link connected, with a single-use card issued for the approved merchant and amount; the Pickle records do not say where payments are available. Claude Duet: it pays through Link or Shop Pay with a one-time card, and both are described as available only in Claude Duet on Pro, Max, and Ultra plans in the US.",
-    "tip": "Check region first: the records place ChatGPT Wallet, Gemini purchases, and Claude Duet's Link and Shop Pay in the US only.",
+    "fact": "Meta Muse: Meta recommends Link by Stripe, which issues a one-time card number per purchase; the other path is Muse logging in to the user's merchant account with credentials from the Secure Credential Store and paying with a card saved there, and purchasing ability can vary by location, merchant, and checkout flow. ChatGPT dots: ChatGPT Wallet (marked temporarily unavailable on December 21, 2026) is for eligible Plus and Pro users in the United States who have a dot and takes eligible US-issued American Express, Chase, Mastercard, or Visa cards; a dot can also pay with a card the user has saved on a merchant's website. Gemini Tasks: purchases need a payment method saved to Google Wallet and require being 18 or over and in the US, with a personal Google Account and History on. Pickle: it pays with a card the user saves to the Vault or, with Link connected, with a single-use card issued for the approved merchant and amount; the Pickle records do not say where payments are available. Claude Duet: it pays through Link or Shop Pay with a one-time card, and both are available only in Claude Duet on Pro, Max, and Ultra plans; Link in the US, Brazil, Canada, Japan, Mexico, and Singapore, and Shop Pay in the US.",
+    "tip": "Check region first: the records place ChatGPT Wallet, Gemini purchases, and Claude Duet's Shop Pay in the US only; Claude Duet's Link also works in Brazil, Canada, Japan, Mexico, and Singapore.",
     "based_on": [
       "muse-019",
       "muse-020",
