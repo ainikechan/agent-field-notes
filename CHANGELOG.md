@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-22
+
+The 374 records are unchanged.
+
+- Added a free page: [What changed in the official help pages](https://agentfieldnotes.pages.dev/changes/), a selection of recent changes with the date we noticed each one.
+- Every question page now ends with a "Read next" section that links to that page and to the [tested records](https://agentfieldnotes.pages.dev/tested/).
+
 ## 2026-12-21
 
 374 records (365 summaries of official pages, 9 test notes).
