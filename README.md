@@ -1,6 +1,6 @@
 # Agent Field Notes: Personal AI Agent Usage Records
 
-374 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-22.
+374 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-25.
 
 There are two kinds:
 
