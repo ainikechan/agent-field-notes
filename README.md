@@ -9,6 +9,8 @@ There are two kinds:
 
 **Website:** <https://agentfieldnotes.pages.dev/> lets you browse every record by product and topic, with a link to the official page behind each documentation record. The tested records are on [their own page](https://agentfieldnotes.pages.dev/tested/). To search the records, call `https://agentfieldnotes.pages.dev/api/search?q=approve+purchase` (JSON). For a plain-text overview, read <https://agentfieldnotes.pages.dev/llms.txt>.
 
+You can also read the free answers on [GitHub Pages](https://ainikechan.github.io/agent-field-notes/) or browse the [XML sitemap](https://ainikechan.github.io/agent-field-notes/sitemap.xml).
+
 Free answers on the website, each a full page:
 
 - [Why didn't my ChatGPT dot act on my email?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-did-not-act-on-email/)
