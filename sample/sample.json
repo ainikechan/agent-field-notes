@@ -7,7 +7,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1331373868832401/",
     "source_title": "How to get started with Muse",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -20,7 +20,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1436362127544482/",
     "source_title": "How Muse works with payments",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -33,7 +33,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1331373868832401/",
     "source_title": "How to get started with Muse",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -46,7 +46,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/2124746764949121/",
     "source_title": "How your Muse agent browses the web",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -59,7 +59,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/1385290430137537/",
     "source_title": "How Muse works with your guidance and approval",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -72,7 +72,7 @@
     "tip": null,
     "source_url": "https://www.meta.com/en-gb/help/superintelligence/2124746764949121/",
     "source_title": "How your Muse agent browses the web",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Meta Muse",
     "audited": false
@@ -85,7 +85,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -98,7 +98,7 @@
     "tip": "Review the existing plugin connections when a dot is created, since it inherits them without a separate grant.",
     "source_url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
     "source_title": "Dots privacy, security, and safety FAQs",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -111,7 +111,7 @@
     "tip": null,
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -124,7 +124,7 @@
     "tip": "Do not repeat a purchase just because the conversation showed an error; confirm with the merchant first to avoid a duplicate order.",
     "source_url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
     "source_title": "Making purchases with ChatGPT Wallet",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": false
@@ -137,7 +137,7 @@
     "tip": "Keep the lack of end-to-end encryption in mind when choosing what to send by text.",
     "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
     "source_title": "Getting started with your dot",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": false
@@ -150,7 +150,7 @@
     "tip": null,
     "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
     "source_title": "Bringing dots to more people in ChatGPT",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "audited": true
@@ -237,14 +237,14 @@
     "id": "pickle-001",
     "category": "basics",
     "situation": "When the owner asks what Pickle is and who can use it",
-    "fact": "Pickle is an app built around the user's own AI character, called their Pickle, which they can chat with, hand tasks to, and connect to the apps they use. It remembers what it learns over time, and those memories can be read, edited and deleted in Bubbles on the Pickle's profile. The page states that Pickle is only for people 18 and older.",
+    "fact": "Pickle is an app built around the user's own AI character, called their Pickle, which they can chat with, hand tasks to, and connect to the apps they use. It remembers what it learns over time, and those memories can be read, edited and deleted in Bubbles on the Pickle's profile. The page states that Pickle is only for people 18 and older, or 16 and older in South Korea and Japan.",
     "tip": null,
     "source_url": "https://www.pickle.com/help/start/what-is-pickle",
     "source_title": "What is Pickle?",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Pickle",
-    "audited": true
+    "audited": false
   },
   {
     "id": "pickle-017",
@@ -254,7 +254,7 @@
     "tip": null,
     "source_url": "https://pickle.com/help/tasks/confirm-before-payment",
     "source_title": "How does Pickle check before paying?",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Pickle",
     "audited": true
@@ -267,7 +267,7 @@
     "tip": null,
     "source_url": "https://www.pickle.com/help/tasks/delegate",
     "source_title": "Give your Pickle a task",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Pickle",
     "audited": true
@@ -280,7 +280,7 @@
     "tip": "Before relying on a scheduled run late in the week, confirm that usage is left.",
     "source_url": "https://www.pickle.com/help/credits/usage-credits",
     "source_title": "How does the usage limit work?",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Pickle",
     "audited": false
@@ -293,7 +293,7 @@
     "tip": null,
     "source_url": "https://www.pickle.com/help/tasks/delegate",
     "source_title": "Give your Pickle a task",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Pickle",
     "audited": true
@@ -306,7 +306,7 @@
     "tip": null,
     "source_url": "https://www.pickle.com/help/start/what-is-pickle",
     "source_title": "What is Pickle?",
-    "last_verified": "2026-12-09",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Pickle",
     "audited": true
@@ -319,7 +319,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "source_urls": [
       "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
       "https://claude.com/resources/articles/claude-duet"
@@ -336,7 +336,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": false
@@ -349,7 +349,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -362,7 +362,7 @@
     "tip": "Check the country the paid plan is billed in, not where the person lives or is travelling.",
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": false
@@ -375,7 +375,7 @@
     "tip": null,
     "source_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
     "source_title": "Get started with Claude Duet",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -388,7 +388,7 @@
     "tip": null,
     "source_url": "https://claude.com/resources/articles/claude-duet",
     "source_title": "Introducing Claude Duet",
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-28",
     "kind": "documentation",
     "agent": "Claude Duet",
     "audited": true
@@ -397,7 +397,7 @@
     "id": "any-019",
     "category": "basics",
     "situation": "When checking whether the owner's country, age, and plan qualify for each agent",
-    "fact": "Meta Muse: the app and website are not yet available everywhere, some features may be missing in a given area, and Muse is free with a usage limit. ChatGPT dots: ChatGPT Pro and Plus include dots for users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland; the help article describes Plus access as 'Rolling out gradually'. Gemini Tasks: tasks require being 18 or over, a personal Google Account, and History on, and are available wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK. Pickle: it is only for people 18 and older and a plan is required to chat and give tasks, except that the Japanese help page says every account in Japan is free; its records list no supported countries. Claude Duet: it needs a Pro, Max, Ultra, or Team plan (with no waitlist) and is available in 153 countries depending on where the paid plan is billed, excluding plans billed in the UK, Switzerland, or the EEA; Enterprise organizations can request a private beta, and its Link payments work in six countries (the US, Brazil, Canada, Japan, Mexico, Singapore) while Shop Pay is US only.",
+    "fact": "Meta Muse: the app and website are not yet available everywhere, some features may be missing in a given area, and Muse is free with a usage limit. ChatGPT dots: ChatGPT Pro and Plus include dots for users aged 18 and older in supported regions, including the EEA, the UK, and Switzerland; the help article describes Plus access as 'Rolling out gradually'. Gemini Tasks: tasks require being 18 or over, a personal Google Account, and History on, and are available wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland, and the UK. Pickle: it is only for people 18 and older, or 16 and older in South Korea and Japan, and a plan is required to chat and give tasks, except that the Japanese help page says every account in Japan is free; its records list no supported countries. Claude Duet: it needs a Pro, Max, Ultra, or Team plan (with no waitlist) and is available in 153 countries depending on where the paid plan is billed, excluding plans billed in the UK, Switzerland, or the EEA; Enterprise organizations can request a private beta, and its Link payments work in six countries (the US, Brazil, Canada, Japan, Mexico, Singapore) while Shop Pay is US only.",
     "tip": "For an owner in the EEA, the UK, or Switzerland, the records list dots as supported and Gemini tasks and Claude Duet as excluded.",
     "based_on": [
       "muse-002",

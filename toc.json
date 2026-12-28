@@ -364,6 +364,76 @@
     "situation": "When personalising how Muse behaves."
   },
   {
+    "id": "muse-053",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "basics",
+    "situation": "When the owner wants Muse to phone a business."
+  },
+  {
+    "id": "muse-054",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "permissions_and_payments",
+    "situation": "When Muse asks to approve a phone call."
+  },
+  {
+    "id": "muse-055",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "failures_and_recovery",
+    "situation": "When a Muse call did not happen or did not go as planned."
+  },
+  {
+    "id": "muse-056",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "basics",
+    "situation": "When the owner wants Muse to send email to other people."
+  },
+  {
+    "id": "muse-057",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "safety",
+    "situation": "When the owner wants to give Muse instructions by email."
+  },
+  {
+    "id": "muse-058",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "failures_and_recovery",
+    "situation": "When Muse cannot send an email or the owner wants its mailbox gone."
+  },
+  {
+    "id": "muse-059",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "safety",
+    "situation": "When an email address linked to Muse may no longer be safe."
+  },
+  {
+    "id": "muse-060",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "basics",
+    "situation": "When deciding whether to let Muse use the owner's Mac."
+  },
+  {
+    "id": "muse-061",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "permissions_and_payments",
+    "situation": "When limiting what Muse can do on the owner's Mac."
+  },
+  {
+    "id": "muse-062",
+    "kind": "documentation",
+    "agent": "Meta Muse",
+    "category": "safety",
+    "situation": "When the owner wants to know whether Muse shares data with Meta ads."
+  },
+  {
     "id": "dots-001",
     "kind": "documentation",
     "agent": "ChatGPT dots",
@@ -893,7 +963,7 @@
     "kind": "documentation",
     "agent": "ChatGPT dots",
     "category": "safety",
-    "situation": "When a dot is copied on an email thread with other people"
+    "situation": "When the owner wonders who will get a dot's email reply on a thread with other people"
   },
   {
     "id": "dots-077",
@@ -992,6 +1062,27 @@
     "agent": "ChatGPT dots",
     "category": "safety",
     "situation": "When people other than the owner can email the dot"
+  },
+  {
+    "id": "dots-091",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "use_cases",
+    "situation": "When the owner wants the dot to take notes in a meeting"
+  },
+  {
+    "id": "dots-092",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "how_to_ask",
+    "situation": "When setting up meeting notes and starting a recording"
+  },
+  {
+    "id": "dots-093",
+    "kind": "documentation",
+    "agent": "ChatGPT dots",
+    "category": "safety",
+    "situation": "When the dot will listen to a meeting with other people in it"
   },
   {
     "id": "gemini-001",
@@ -2378,6 +2469,20 @@
     "agent": "Claude Duet",
     "category": "basics",
     "situation": "When asking Claude Duet to work with projects, Claude Code sessions, or Cowork tasks"
+  },
+  {
+    "id": "duet-064",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "use_cases",
+    "situation": "When the owner wants to change an open page by speaking on a Claude Duet call"
+  },
+  {
+    "id": "duet-065",
+    "kind": "documentation",
+    "agent": "Claude Duet",
+    "category": "safety",
+    "situation": "When using edit by voice with other people nearby"
   },
   {
     "id": "any-001",

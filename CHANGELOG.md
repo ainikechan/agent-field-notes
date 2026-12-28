@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-28
+
+389 records (380 summaries of official pages, 9 test notes).
+
+- Meta Muse: added muse-053 to muse-062 from help pages we had not summarized yet: phone calls to US businesses (plans, approval before each call, daily limits), Muse's own @muse.ai email address and Muse Mail, the Mac app and its permissions, and the new Interests Connector. Re-read all 52 earlier Muse records; none needed changes. any-021 and any-022 now include Muse's calls and email.
+- ChatGPT dots: added dots-091 to dots-093 on meeting notes in the macOS desktop app. The email page no longer suggests CC-ing your dot, and on Enterprise the dot replies only to you by default (dots-075, dots-076, dots-079). The getting-started page no longer mentions Apple Watch (dots-009). Also dots-005, dots-007 (handle), dots-015, dots-016, dots-047, dots-089.
+- Claude Duet: added duet-064 and duet-065 on editing a page by voice (beta). Duet is now on by default for most Team plans (duet-061). Pro, Max, and Ultra can choose the model and effort (duet-008). Unused limit resets expired on December 15 (duet-016, any-018), and a reset does not clear shared team limits (duet-017). Also duet-007.
+- Pickle: the minimum age is 16 in South Korea and Japan, 18 elsewhere (pickle-001, any-019).
+- Updated the free question pages on [your dot's email address](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-own-email-address/) and [a dot that did not act on your email](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-did-not-act-on-email/), and added four entries to [What changed](https://agentfieldnotes.pages.dev/changes/).
+- The free question pages are also copied into `docs/` for GitHub Pages.
+
 ## 2026-12-22
 
 The 374 records are unchanged.
