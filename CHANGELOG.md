@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-29
+
+389 records (380 summaries of official pages, 9 test notes). No record changed.
+
+- Search API and MCP: developer words (api, mcp, sdk, webhook, developer) now also match records about connecting apps, as a weaker match. Before, a query such as `pickle api` returned no records at all.
+
 ## 2026-12-28
 
 389 records (380 summaries of official pages, 9 test notes).
