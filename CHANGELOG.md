@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-30
+
+389 records (380 summaries of official pages, 9 test notes). No record changed.
+
+- Question pages: one line under the answer now says what the full set adds for that question (how many of the related records are only in the full set) and links to the buy page. The same offer is still at the end of the page.
+
 ## 2026-12-29
 
 389 records (380 summaries of official pages, 9 test notes). No record changed.
