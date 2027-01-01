@@ -1,6 +1,6 @@
 # Agent Field Notes: Personal AI Agent Usage Records
 
-389 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2026-12-30.
+389 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2027-01-01.
 
 There are two kinds:
 
@@ -22,6 +22,7 @@ Free answers on the website, each a full page:
 - [Does Meta's Muse support MCP, and how does it connect to other apps?](https://agentfieldnotes.pages.dev/questions/meta-muse-mcp-and-connectors/)
 - [How do scheduled tasks work in the Pickle app, and why did one not run?](https://agentfieldnotes.pages.dev/questions/pickle-scheduled-tasks/)
 - [Can a script or another AI agent hand a task to ChatGPT dots, Claude Duet, Gemini, Meta Muse, or Pickle?](https://agentfieldnotes.pages.dev/questions/hand-a-task-to-a-personal-ai-agent-from-a-script/)
+- [Does Claude Duet have an API or MCP, and which apps can it connect to?](https://agentfieldnotes.pages.dev/questions/claude-duet-api-mcp-and-connectors/)
 - Tested: [Meta Muse summary showed the old date and time after we changed them](https://agentfieldnotes.pages.dev/records/muse-t03/)
 - Tested: [Two Meta Muse research tasks in two side chats, with one redirected](https://agentfieldnotes.pages.dev/records/muse-t05/)
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01
+
+389 records (380 summaries of official pages, 9 test notes). No record changed.
+
+- New free question page: Does Claude Duet have an API or MCP, and which apps can it connect to? It covers which connectors and plugins carry over from a Claude account, what the help pages say and do not say about custom (remote MCP) connectors in Claude Duet, and the cloud browser, Mac, payment, and Claude Code routes.
+
 ## 2026-12-30
 
 389 records (380 summaries of official pages, 9 test notes). No record changed.
