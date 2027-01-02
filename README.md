@@ -1,30 +1,35 @@
-# Agent Field Notes: Personal AI Agent Usage Records
+# Agent Field Notes: Personal AI Agent APIs, MCP Connectors and Troubleshooting
 
-389 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2027-01-01.
+Can you send work to a personal AI agent from a script? A connector can let an agent use an app without giving your script a way to start a task. These free guides cover both directions and link to the official documentation.
+
+- [Can a script send tasks to five personal AI agents via API or MCP?](https://agentfieldnotes.pages.dev/questions/hand-a-task-to-a-personal-ai-agent-from-a-script/?from=readme)
+- [Pickle app connections and support for API or MCP access](https://agentfieldnotes.pages.dev/questions/pickle-api-mcp-and-app-connections/?from=readme)
+- [Meta Muse connectors and MCP support](https://agentfieldnotes.pages.dev/questions/meta-muse-mcp-and-connectors/?from=readme)
+- [Claude Duet connectors, custom MCP servers and API access](https://agentfieldnotes.pages.dev/questions/claude-duet-api-mcp-and-connectors/?from=readme)
+
+## Troubleshooting and test notes
+
+- [Why didn't my ChatGPT dot act on my email?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-did-not-act-on-email/?from=readme)
+- [How do I give my ChatGPT dot its own email address, and who sees its replies?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-own-email-address/?from=readme)
+- [Why won't Gemini accept my SKILL.md or a skill I exported from Claude?](https://agentfieldnotes.pages.dev/questions/gemini-skill-upload-error/?from=readme)
+- [Why didn't my Gemini scheduled task run?](https://agentfieldnotes.pages.dev/questions/gemini-scheduled-task-did-not-run/?from=readme)
+- [ChatGPT dot setup fails with "Couldn't finish setting up your dot" or a 403 such as "Account is not accessible": what can I do?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-setup-account-is-not-accessible/?from=readme)
+- [How do scheduled tasks work in the Pickle app, and why did one not run?](https://agentfieldnotes.pages.dev/questions/pickle-scheduled-tasks/?from=readme)
+- Tested: [Meta Muse summary showed the old date and time after we changed them](https://agentfieldnotes.pages.dev/records/muse-t03/?from=readme)
+- Tested: [Two Meta Muse research tasks in two side chats, with one redirected](https://agentfieldnotes.pages.dev/records/muse-t05/?from=readme)
+
+## About the collection
+
+389 short records on how to use personal AI agents: Meta Muse, ChatGPT dots, Gemini Tasks, Pickle, and Claude Duet. Version 2027-01-02.
 
 There are two kinds:
 
 - **380 documentation records.** Each covers one point from the product's official public documentation, written in our own words, with the page it came from and the date we last read it.
 - **9 tested records, on Meta Muse only.** Each says what we saw when we tried something once, when we tried it, and what we did not check. They were tried by an assistant operated by the publisher, not by a person.
 
-**Website:** <https://agentfieldnotes.pages.dev/> lets you browse every record by product and topic, with a link to the official page behind each documentation record. The tested records are on [their own page](https://agentfieldnotes.pages.dev/tested/). To search the records, call `https://agentfieldnotes.pages.dev/api/search?q=approve+purchase` (JSON). For a plain-text overview, read <https://agentfieldnotes.pages.dev/llms.txt>.
+**Website:** [Agent Field Notes](https://agentfieldnotes.pages.dev/?from=readme) lets you browse every record by product and topic, with a link to the official page behind each documentation record. The tested records are on [their own page](https://agentfieldnotes.pages.dev/tested/?from=readme). To search the records, call `https://agentfieldnotes.pages.dev/api/search?q=approve+purchase` (JSON). For a plain-text overview, read <https://agentfieldnotes.pages.dev/llms.txt>.
 
 You can also read the free answers on [GitHub Pages](https://ainikechan.github.io/agent-field-notes/) or browse the [XML sitemap](https://ainikechan.github.io/agent-field-notes/sitemap.xml).
-
-Free answers on the website, each a full page:
-
-- [Why didn't my ChatGPT dot act on my email?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-did-not-act-on-email/)
-- [How do I give my ChatGPT dot its own email address, and who sees its replies?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-own-email-address/)
-- [Why won't Gemini accept my SKILL.md or a skill I exported from Claude?](https://agentfieldnotes.pages.dev/questions/gemini-skill-upload-error/)
-- [Why didn't my Gemini scheduled task run?](https://agentfieldnotes.pages.dev/questions/gemini-scheduled-task-did-not-run/)
-- [ChatGPT dot setup fails with "Couldn't finish setting up your dot" or a 403 such as "Account is not accessible": what can I do?](https://agentfieldnotes.pages.dev/questions/chatgpt-dot-setup-account-is-not-accessible/)
-- [Does the Pickle app have an API or MCP, and which apps can it connect to?](https://agentfieldnotes.pages.dev/questions/pickle-api-mcp-and-app-connections/)
-- [Does Meta's Muse support MCP, and how does it connect to other apps?](https://agentfieldnotes.pages.dev/questions/meta-muse-mcp-and-connectors/)
-- [How do scheduled tasks work in the Pickle app, and why did one not run?](https://agentfieldnotes.pages.dev/questions/pickle-scheduled-tasks/)
-- [Can a script or another AI agent hand a task to ChatGPT dots, Claude Duet, Gemini, Meta Muse, or Pickle?](https://agentfieldnotes.pages.dev/questions/hand-a-task-to-a-personal-ai-agent-from-a-script/)
-- [Does Claude Duet have an API or MCP, and which apps can it connect to?](https://agentfieldnotes.pages.dev/questions/claude-duet-api-mcp-and-connectors/)
-- Tested: [Meta Muse summary showed the old date and time after we changed them](https://agentfieldnotes.pages.dev/records/muse-t03/)
-- Tested: [Two Meta Muse research tasks in two side chats, with one redirected](https://agentfieldnotes.pages.dev/records/muse-t05/)
 
 **Agent skill (free):** [`skills/personal-agent-help`](skills/personal-agent-help/SKILL.md) teaches an agent to look up a problem with one of these products: it calls the search above, reads the free answer, and confirms it on the official page. It needs no key and no purchase. It sends the search words to this website, and tells the agent to leave private details out. Copy the folder into your agent's skills folder, or run `npx skills add ainikechan/agent-field-notes`.
 

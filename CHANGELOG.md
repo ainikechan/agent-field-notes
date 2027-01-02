@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-02
+
+389 records (380 summaries of official pages, 9 test notes). No record changed.
+
+- Grouped the free guides by task and added direct links to API and MCP comparisons at the top of the README.
+
 ## 2027-01-01
 
 389 records (380 summaries of official pages, 9 test notes). No record changed.
